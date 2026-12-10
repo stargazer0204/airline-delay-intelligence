@@ -35,11 +35,18 @@ airline-delay-intelligence/
 ```
 
 ## Setup
-_Coming in the next step (virtual environment + requirements)._
+```powershell
+git clone https://github.com/stargazer0204/airline-delay-intelligence.git
+cd airline-delay-intelligence
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+Then download the data (see **Data** above) and run `notebooks/01_data_cleaning.ipynb`._
 
 ## Roadmap
 - [x] Phase 1a — Repo scaffold
-- [ ] Phase 1b — Data download, data dictionary, cleaning notebook
+- [x] Phase 1b — Data download, data dictionary, cleaning notebook
 - [ ] Phase 2 — Exploratory analysis & ops dashboards
 - [ ] Phase 3 — Delay prediction model
 - [ ] Phase 4 — Insights write-up

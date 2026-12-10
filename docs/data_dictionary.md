@@ -101,4 +101,18 @@
 
 ## Known limitations
 - **No delay-cause columns** (carrier / weather / NAS / security / late-aircraft minutes) in this mirror.
-- **Cancelled flights have no actual times** — `DepTime`, `ArrTime`, `ArrDelay` etc. will be empty (NaN) for
+- **Cancelled flights have no actual times** — `DepTime`, `ArrTime`, `ArrDelay` etc. are empty (NaN) for them. Diverted flights have no arrival-side outcomes. Handled in cleaning with a `FlightStatus` label (not imputed).
+- **Times are local**, so flights crossing time zones can't be compared by subtracting `hhmm` values directly. Use the `*Delay` and `*ElapsedTime` columns, which are already in minutes.
+- **Coverage:** the 2022 file contains **January–July only**.
+- Source definitions: `data/raw/readme.md` (from the Kaggle download) and BTS field descriptions.
+
+---
+
+## Derived columns (created in `01_data_cleaning.ipynb`)
+| Column | Type | Meaning | Known before departure? |
+|---|---|---|---|
+| FlightStatus | category | Completed / Cancelled / Diverted | ❌ |
+| CRSDepMinutes | int | Scheduled departure, minutes after local midnight (e.g. 1435 → 875) | ✅ |
+| CRSArrMinutes | int | Scheduled arrival, minutes after local midnight | ✅ |
+| DepHour | int | Scheduled departure hour, 0–23 | ✅ |
+| ScheduledDeparture | datetime | FlightDate + scheduled departure time (local) — used to order each aircraft's flights | ✅ |
