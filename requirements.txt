@@ -1,0 +1,11 @@
+# Data handling
+pandas>=2.2
+numpy>=2.1
+pyarrow>=17.0
+
+# Visualisation
+matplotlib>=3.9
+seaborn>=0.13
+
+# Notebooks (lets VS Code run .ipynb files with this venv)
+ipykernel>=6.29
