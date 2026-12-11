@@ -10,6 +10,24 @@ On-time performance is a core metric for any airline — IndiGo built its brand 
 
 > **Why U.S. data?** India's DGCA publishes only aggregate on-time figures. BTS releases flight-by-flight records (~600k flights/month), which makes them the standard open dataset for delay modelling. The methods transfer directly to Indian operations.
 
+## Key findings (July 2022, 605,705 completed U.S. flights)
+
+**1. Delay propagation is the main engine.** When an aircraft's previous leg arrives 15+ min late, its next departure is late **75.5%** of the time vs **14.3%** after an on-time arrival (**5.3×**). For typical 30–59 min delays, the turnaround absorbs essentially **zero** minutes.
+
+![Delay propagation](reports/figures/q4_delay_propagation.png)
+
+**2. Lateness snowballs through the day** — from **7.4%** at 5 AM to **36.5%** at 8 PM, rising ~5 points with every leg an aircraft flies.
+
+![Late rate by hour](reports/figures/q1_late_rate_by_hour.png)
+
+**3. Short turnarounds pass delays on.** Southwest schedules a median **45-min** turnaround vs **60 min** for other airlines and passes on a late inbound **91%** vs **70%** of the time. At the same airports, it departs late **15–26 points** more often.
+
+![Late rate by airline](reports/figures/q2_late_rate_by_airline.png)
+
+**4. Routes into leisure hubs (Orlando, Las Vegas) are the most delay-prone;** all five best routes end in Seattle.
+
+*Full analysis: [`notebooks/02_eda.ipynb`](notebooks/02_eda.ipynb)*
+
 ## Data
 - **Origin:** U.S. Bureau of Transportation Statistics (BTS) — *Reporting Carrier On-Time Performance* data
 - **Mirror used:** Kaggle — [Flight Status Prediction (robikscube)](https://www.kaggle.com/datasets/robikscube/flight-delay-dataset-20182022). The BTS site (transtats.bts.gov) was unreachable from India, so this BTS-derived mirror is used.
@@ -47,9 +65,9 @@ Then download the data (see **Data** above) and run `notebooks/01_data_cleaning.
 ## Roadmap
 - [x] Phase 1a — Repo scaffold
 - [x] Phase 1b — Data download, data dictionary, cleaning notebook
-- [ ] Phase 2 — Exploratory analysis & ops dashboards
+- [x] Phase 2 — Exploratory analysis (timing, airports, airlines, routes, delay propagation)
 - [ ] Phase 3 — Delay prediction model
-- [ ] Phase 4 — Insights write-up
+- [ ] Phase 4 — Insights write-up & ops dashboard
 
 ## Tech
 Python · pandas · Jupyter · scikit-learn · matplotlib/seaborn
