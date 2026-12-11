@@ -13,3 +13,7 @@ ipykernel>=6.29
 
 # Modelling
 scikit-learn>=1.5
+
+
+# Dashboard
+streamlit>=1.50

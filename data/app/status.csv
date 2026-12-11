@@ -1,0 +1,22 @@
+Operating_Airline,airline_name,flights,completed,cancelled,diverted,arr_late
+9E,Endeavor Air Inc.,20164,18971,1115,78,3660
+AA,American Airlines Inc.,76614,73903,2448,263,21810
+AS,Alaska Airlines Inc.,20387,20236,100,51,3687
+B6,JetBlue Airways,22867,22340,415,112,6928
+C5,"Commutair Aka Champlain Enterprises, Inc.",7246,7108,106,32,1312
+DL,Delta Air Lines Inc.,78767,77802,788,177,15113
+F9,Frontier Airlines Inc.,13175,12997,145,33,3446
+G4,Allegiant Air,12433,12220,184,29,4643
+G7,"GoJet Airlines, LLC d/b/a United Express",4451,4158,278,15,845
+HA,Hawaiian Airlines Inc.,6754,6741,6,7,1291
+MQ,Envoy Air,21855,21669,128,58,3853
+NK,Spirit Air Lines,19392,19292,68,32,4015
+OH,Comair Inc.,19154,18522,540,92,4847
+OO,SkyWest Airlines Inc.,65226,64509,497,220,10447
+PT,Capital Cargo International,7183,7080,77,26,1162
+QX,Horizon Air,8516,8472,35,9,1049
+UA,United Air Lines Inc.,55510,54482,825,203,11827
+WN,Southwest Airlines Co.,117844,115619,1843,382,34142
+YV,Mesa Airlines Inc.,9586,9380,187,19,1980
+YX,Republic Airlines,26714,25422,1195,97,5393
+ZW,Air Wisconsin Airlines Corp,4952,4782,153,17,638

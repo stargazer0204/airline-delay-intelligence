@@ -1,0 +1,1873 @@
+Origin,Operating_Airline,city,flights,dep_late,taxi_out_sum
+ABE,9E,"Allentown/Bethlehem/Easton, PA",35,4,445.0
+ABE,G4,"Allentown/Bethlehem/Easton, PA",173,41,1913.0
+ABE,MQ,"Allentown/Bethlehem/Easton, PA",60,12,788.0
+ABE,OH,"Allentown/Bethlehem/Easton, PA",82,12,1219.0
+ABE,OO,"Allentown/Bethlehem/Easton, PA",69,21,963.0
+ABE,ZW,"Allentown/Bethlehem/Easton, PA",61,9,877.0
+ABI,MQ,"Abilene, TX",172,24,1783.0
+ABQ,AA,"Albuquerque, NM",247,58,3418.0
+ABQ,AS,"Albuquerque, NM",48,12,777.0
+ABQ,B6,"Albuquerque, NM",31,14,440.0
+ABQ,C5,"Albuquerque, NM",36,1,596.0
+ABQ,DL,"Albuquerque, NM",104,17,1940.0
+ABQ,F9,"Albuquerque, NM",8,7,126.0
+ABQ,MQ,"Albuquerque, NM",31,3,383.0
+ABQ,OO,"Albuquerque, NM",327,27,4718.0
+ABQ,UA,"Albuquerque, NM",151,29,2549.0
+ABQ,WN,"Albuquerque, NM",674,190,7437.0
+ABQ,YV,"Albuquerque, NM",103,15,1473.0
+ABR,OO,"Aberdeen, SD",62,8,683.0
+ABY,9E,"Albany, GA",78,16,1195.0
+ACK,9E,"Nantucket, MA",118,27,2186.0
+ACK,B6,"Nantucket, MA",206,47,3085.0
+ACK,G7,"Nantucket, MA",99,26,2205.0
+ACK,YX,"Nantucket, MA",99,20,1777.0
+ACT,MQ,"Waco, TX",141,23,1386.0
+ACV,OO,"Arcata/Eureka, CA",173,16,2161.0
+ACY,NK,"Atlantic City, NJ",336,45,3939.0
+ADK,AS,"Adak Island, AK",9,4,150.0
+ADQ,AS,"Kodiak, AK",119,8,1129.0
+AEX,9E,"Alexandria, LA",67,14,1271.0
+AEX,MQ,"Alexandria, LA",91,21,1194.0
+AGS,9E,"Augusta, GA",172,30,2642.0
+AGS,MQ,"Augusta, GA",61,12,796.0
+AGS,OH,"Augusta, GA",105,24,1548.0
+AGS,PT,"Augusta, GA",27,9,388.0
+AKN,AS,"King Salmon, AK",72,57,701.0
+ALB,9E,"Albany, NY",109,7,1592.0
+ALB,AA,"Albany, NY",75,23,992.0
+ALB,B6,"Albany, NY",62,23,795.0
+ALB,C5,"Albany, NY",91,17,1401.0
+ALB,DL,"Albany, NY",88,19,1069.0
+ALB,F9,"Albany, NY",40,8,580.0
+ALB,G4,"Albany, NY",50,16,661.0
+ALB,G7,"Albany, NY",54,7,1014.0
+ALB,OH,"Albany, NY",108,15,1899.0
+ALB,OO,"Albany, NY",102,14,1598.0
+ALB,PT,"Albany, NY",122,11,1848.0
+ALB,UA,"Albany, NY",86,16,1338.0
+ALB,WN,"Albany, NY",286,53,2880.0
+ALB,YX,"Albany, NY",89,12,1591.0
+ALB,ZW,"Albany, NY",1,0,12.0
+ALO,MQ,"Waterloo, IA",57,13,582.0
+ALW,QX,"Walla Walla, WA",62,3,381.0
+AMA,C5,"Amarillo, TX",31,4,470.0
+AMA,G4,"Amarillo, TX",9,6,104.0
+AMA,MQ,"Amarillo, TX",49,1,638.0
+AMA,OO,"Amarillo, TX",175,31,2812.0
+AMA,WN,"Amarillo, TX",194,29,1812.0
+ANC,AA,"Anchorage, AK",91,26,1348.0
+ANC,AS,"Anchorage, AK",1547,222,23926.0
+ANC,DL,"Anchorage, AK",341,20,4763.0
+ANC,QX,"Anchorage, AK",157,17,1918.0
+ANC,UA,"Anchorage, AK",216,80,3328.0
+APN,OO,"Alpena, MI",53,7,636.0
+ART,PT,"Watertown, NY",61,1,716.0
+ASE,OO,"Aspen, CO",545,125,11149.0
+ATL,9E,"Atlanta, GA",2204,408,41666.0
+ATL,AA,"Atlanta, GA",511,145,9382.0
+ATL,AS,"Atlanta, GA",122,14,2375.0
+ATL,B6,"Atlanta, GA",146,66,2644.0
+ATL,DL,"Atlanta, GA",18205,4815,294063.0
+ATL,F9,"Atlanta, GA",733,236,14017.0
+ATL,MQ,"Atlanta, GA",111,29,1963.0
+ATL,NK,"Atlanta, GA",804,139,11823.0
+ATL,OH,"Atlanta, GA",145,44,3084.0
+ATL,OO,"Atlanta, GA",562,185,10429.0
+ATL,UA,"Atlanta, GA",423,85,8116.0
+ATL,WN,"Atlanta, GA",2692,1065,39823.0
+ATL,YV,"Atlanta, GA",133,12,2208.0
+ATL,YX,"Atlanta, GA",418,77,7437.0
+ATW,9E,"Appleton, WI",18,4,243.0
+ATW,DL,"Appleton, WI",36,5,411.0
+ATW,G4,"Appleton, WI",104,29,1397.0
+ATW,MQ,"Appleton, WI",62,6,855.0
+ATW,OO,"Appleton, WI",182,35,2823.0
+ATW,ZW,"Appleton, WI",108,11,1698.0
+AUS,9E,"Austin, TX",33,6,531.0
+AUS,AA,"Austin, TX",1384,355,20005.0
+AUS,AS,"Austin, TX",254,40,4243.0
+AUS,B6,"Austin, TX",91,25,1178.0
+AUS,DL,"Austin, TX",820,142,11673.0
+AUS,F9,"Austin, TX",31,9,426.0
+AUS,G4,"Austin, TX",173,65,2462.0
+AUS,HA,"Austin, TX",13,11,220.0
+AUS,MQ,"Austin, TX",728,161,9386.0
+AUS,NK,"Austin, TX",123,50,2004.0
+AUS,OO,"Austin, TX",131,23,1969.0
+AUS,QX,"Austin, TX",26,5,330.0
+AUS,UA,"Austin, TX",724,118,10419.0
+AUS,WN,"Austin, TX",3015,914,32511.0
+AUS,YV,"Austin, TX",61,11,1001.0
+AVL,9E,"Asheville, NC",51,14,841.0
+AVL,AA,"Asheville, NC",30,10,411.0
+AVL,B6,"Asheville, NC",25,13,348.0
+AVL,DL,"Asheville, NC",158,32,2108.0
+AVL,G4,"Asheville, NC",273,65,2996.0
+AVL,MQ,"Asheville, NC",131,42,1677.0
+AVL,OH,"Asheville, NC",181,40,3597.0
+AVL,PT,"Asheville, NC",50,10,945.0
+AVL,YX,"Asheville, NC",95,16,1535.0
+AVL,ZW,"Asheville, NC",61,10,1067.0
+AVP,AA,"Scranton/Wilkes-Barre, PA",82,23,945.0
+AVP,G7,"Scranton/Wilkes-Barre, PA",56,4,852.0
+AVP,MQ,"Scranton/Wilkes-Barre, PA",61,11,880.0
+AVP,ZW,"Scranton/Wilkes-Barre, PA",61,9,865.0
+AZA,G4,"Phoenix, AZ",441,78,5776.0
+AZO,9E,"Kalamazoo, MI",70,9,1063.0
+AZO,MQ,"Kalamazoo, MI",62,8,841.0
+BDL,AA,"Hartford, CT",372,91,5469.0
+BDL,B6,"Hartford, CT",143,52,2308.0
+BDL,DL,"Hartford, CT",357,43,4915.0
+BDL,F9,"Hartford, CT",141,38,2253.0
+BDL,NK,"Hartford, CT",154,32,2238.0
+BDL,OH,"Hartford, CT",87,12,1611.0
+BDL,OO,"Hartford, CT",5,1,73.0
+BDL,UA,"Hartford, CT",194,22,3104.0
+BDL,WN,"Hartford, CT",299,66,3287.0
+BDL,YV,"Hartford, CT",66,11,952.0
+BDL,YX,"Hartford, CT",117,16,1613.0
+BET,AS,"Bethel, AK",62,8,623.0
+BFF,OO,"Scottsbluff, NE",68,10,1074.0
+BFL,OO,"Bakersfield, CA",117,6,1682.0
+BFL,YV,"Bakersfield, CA",83,13,1146.0
+BGM,9E,"Binghamton, NY",31,3,318.0
+BGR,9E,"Bangor, ME",160,20,2120.0
+BGR,AA,"Bangor, ME",59,13,821.0
+BGR,G4,"Bangor, ME",32,14,450.0
+BGR,MQ,"Bangor, ME",31,5,392.0
+BGR,OH,"Bangor, ME",148,20,2153.0
+BGR,OO,"Bangor, ME",5,2,68.0
+BGR,YX,"Bangor, ME",114,21,1963.0
+BHM,9E,"Birmingham, AL",45,6,707.0
+BHM,AA,"Birmingham, AL",55,36,759.0
+BHM,C5,"Birmingham, AL",101,20,1775.0
+BHM,DL,"Birmingham, AL",206,40,3147.0
+BHM,MQ,"Birmingham, AL",151,32,2057.0
+BHM,OH,"Birmingham, AL",244,42,4124.0
+BHM,OO,"Birmingham, AL",100,24,1465.0
+BHM,WN,"Birmingham, AL",296,92,3038.0
+BHM,YV,"Birmingham, AL",35,12,520.0
+BHM,ZW,"Birmingham, AL",60,10,1011.0
+BIH,OO,"Bishop, CA",26,4,424.0
+BIL,DL,"Billings, MT",81,6,1006.0
+BIL,G4,"Billings, MT",19,7,221.0
+BIL,MQ,"Billings, MT",88,10,1136.0
+BIL,OO,"Billings, MT",86,1,1253.0
+BIL,QX,"Billings, MT",65,6,843.0
+BIL,UA,"Billings, MT",58,7,1137.0
+BIL,YV,"Billings, MT",5,0,88.0
+BIS,DL,"Bismarck/Mandan, ND",1,0,13.0
+BIS,F9,"Bismarck/Mandan, ND",9,4,100.0
+BIS,G4,"Bismarck/Mandan, ND",31,20,343.0
+BIS,OO,"Bismarck/Mandan, ND",285,51,4132.0
+BJI,OO,"Bemidji, MN",72,9,796.0
+BKG,F9,"Branson, MO",18,7,216.0
+BLI,G4,"Bellingham, WA",91,7,1079.0
+BLI,QX,"Bellingham, WA",145,10,1602.0
+BLI,WN,"Bellingham, WA",92,28,883.0
+BLV,G4,"Belleville, IL",155,70,1886.0
+BMI,9E,"Bloomington/Normal, IL",27,3,366.0
+BMI,F9,"Bloomington/Normal, IL",13,1,170.0
+BMI,G4,"Bloomington/Normal, IL",33,8,353.0
+BMI,MQ,"Bloomington/Normal, IL",62,8,760.0
+BMI,OO,"Bloomington/Normal, IL",40,14,531.0
+BMI,YV,"Bloomington/Normal, IL",58,22,772.0
+BNA,9E,"Nashville, TN",191,37,2891.0
+BNA,AA,"Nashville, TN",501,129,7255.0
+BNA,AS,"Nashville, TN",58,26,1163.0
+BNA,B6,"Nashville, TN",183,59,2833.0
+BNA,DL,"Nashville, TN",723,105,10080.0
+BNA,F9,"Nashville, TN",83,27,1424.0
+BNA,G4,"Nashville, TN",270,106,3825.0
+BNA,G7,"Nashville, TN",31,10,562.0
+BNA,MQ,"Nashville, TN",186,30,2585.0
+BNA,NK,"Nashville, TN",234,59,3080.0
+BNA,OH,"Nashville, TN",146,48,2427.0
+BNA,OO,"Nashville, TN",266,33,4381.0
+BNA,UA,"Nashville, TN",268,71,4164.0
+BNA,WN,"Nashville, TN",3767,1025,44601.0
+BNA,YV,"Nashville, TN",75,10,1048.0
+BNA,YX,"Nashville, TN",571,99,8907.0
+BOI,AA,"Boise, ID",121,17,1933.0
+BOI,AS,"Boise, ID",61,11,1150.0
+BOI,DL,"Boise, ID",231,38,3113.0
+BOI,G4,"Boise, ID",28,9,418.0
+BOI,MQ,"Boise, ID",29,4,456.0
+BOI,OO,"Boise, ID",852,94,12715.0
+BOI,QX,"Boise, ID",632,69,7517.0
+BOI,UA,"Boise, ID",89,12,1209.0
+BOI,WN,"Boise, ID",380,95,4116.0
+BOS,9E,"Boston, MA",322,80,8149.0
+BOS,AA,"Boston, MA",1806,366,38860.0
+BOS,AS,"Boston, MA",208,19,5545.0
+BOS,B6,"Boston, MA",3743,905,68913.0
+BOS,DL,"Boston, MA",1856,533,40731.0
+BOS,F9,"Boston, MA",30,6,665.0
+BOS,G4,"Boston, MA",80,25,1331.0
+BOS,HA,"Boston, MA",17,2,321.0
+BOS,MQ,"Boston, MA",122,21,2401.0
+BOS,NK,"Boston, MA",280,87,4764.0
+BOS,PT,"Boston, MA",126,19,3041.0
+BOS,UA,"Boston, MA",975,149,18202.0
+BOS,WN,"Boston, MA",545,132,7656.0
+BOS,YX,"Boston, MA",1906,326,46133.0
+BPT,MQ,"Beaumont/Port Arthur, TX",62,8,780.0
+BQK,9E,"Brunswick, GA",88,10,1639.0
+BQN,B6,"Aguadilla, PR",74,34,942.0
+BQN,F9,"Aguadilla, PR",18,8,240.0
+BQN,NK,"Aguadilla, PR",62,21,688.0
+BQN,UA,"Aguadilla, PR",31,14,358.0
+BRD,OO,"Brainerd, MN",71,3,718.0
+BRO,C5,"Brownsville, TX",93,4,1175.0
+BRO,MQ,"Brownsville, TX",13,1,152.0
+BRO,OO,"Brownsville, TX",109,10,1427.0
+BRW,AS,"Barrow, AK",25,15,279.0
+BTM,OO,"Butte, MT",39,3,559.0
+BTR,C5,"Baton Rouge, LA",159,12,2436.0
+BTR,DL,"Baton Rouge, LA",114,20,1372.0
+BTR,MQ,"Baton Rouge, LA",61,12,705.0
+BTR,OH,"Baton Rouge, LA",60,18,988.0
+BTR,OO,"Baton Rouge, LA",63,14,861.0
+BTV,9E,"Burlington, VT",159,31,2895.0
+BTV,AA,"Burlington, VT",51,19,711.0
+BTV,B6,"Burlington, VT",61,10,823.0
+BTV,C5,"Burlington, VT",56,15,1028.0
+BTV,DL,"Burlington, VT",44,13,652.0
+BTV,F9,"Burlington, VT",9,1,154.0
+BTV,G7,"Burlington, VT",6,0,113.0
+BTV,MQ,"Burlington, VT",41,6,645.0
+BTV,OH,"Burlington, VT",144,27,2243.0
+BTV,OO,"Burlington, VT",40,7,687.0
+BTV,UA,"Burlington, VT",90,15,1330.0
+BTV,YX,"Burlington, VT",149,16,2384.0
+BUF,9E,"Buffalo, NY",162,23,2075.0
+BUF,AA,"Buffalo, NY",209,53,2688.0
+BUF,B6,"Buffalo, NY",180,44,1997.0
+BUF,C5,"Buffalo, NY",89,15,1187.0
+BUF,DL,"Buffalo, NY",230,33,2609.0
+BUF,F9,"Buffalo, NY",120,36,1531.0
+BUF,G7,"Buffalo, NY",5,0,66.0
+BUF,MQ,"Buffalo, NY",5,1,64.0
+BUF,OH,"Buffalo, NY",154,29,2425.0
+BUF,OO,"Buffalo, NY",22,6,424.0
+BUF,UA,"Buffalo, NY",85,12,1268.0
+BUF,WN,"Buffalo, NY",390,83,3601.0
+BUF,YX,"Buffalo, NY",151,15,2215.0
+BUF,ZW,"Buffalo, NY",5,1,92.0
+BUR,AA,"Burbank, CA",61,10,1330.0
+BUR,AS,"Burbank, CA",126,9,2429.0
+BUR,B6,"Burbank, CA",30,9,638.0
+BUR,F9,"Burbank, CA",18,0,330.0
+BUR,NK,"Burbank, CA",61,14,1181.0
+BUR,OO,"Burbank, CA",244,14,4298.0
+BUR,UA,"Burbank, CA",49,10,963.0
+BUR,WN,"Burbank, CA",2009,569,28465.0
+BUR,YV,"Burbank, CA",78,13,1589.0
+BWI,9E,"Baltimore, MD",100,22,2208.0
+BWI,AA,"Baltimore, MD",340,83,5825.0
+BWI,AS,"Baltimore, MD",62,2,966.0
+BWI,B6,"Baltimore, MD",68,15,1240.0
+BWI,DL,"Baltimore, MD",401,71,5752.0
+BWI,F9,"Baltimore, MD",119,34,2161.0
+BWI,G4,"Baltimore, MD",29,8,420.0
+BWI,MQ,"Baltimore, MD",25,2,523.0
+BWI,NK,"Baltimore, MD",507,96,7065.0
+BWI,OH,"Baltimore, MD",9,1,131.0
+BWI,OO,"Baltimore, MD",15,4,231.0
+BWI,UA,"Baltimore, MD",260,34,3665.0
+BWI,WN,"Baltimore, MD",5649,2556,74341.0
+BWI,YX,"Baltimore, MD",78,14,1639.0
+BZN,AA,"Bozeman, MT",93,20,1545.0
+BZN,AS,"Bozeman, MT",60,7,1050.0
+BZN,B6,"Bozeman, MT",22,7,357.0
+BZN,DL,"Bozeman, MT",181,18,2470.0
+BZN,G4,"Bozeman, MT",46,23,629.0
+BZN,MQ,"Bozeman, MT",5,1,67.0
+BZN,OO,"Bozeman, MT",257,30,4120.0
+BZN,QX,"Bozeman, MT",36,5,544.0
+BZN,UA,"Bozeman, MT",190,39,2963.0
+BZN,WN,"Bozeman, MT",173,59,2161.0
+BZN,YV,"Bozeman, MT",22,4,313.0
+CAE,9E,"Columbia, SC",29,3,417.0
+CAE,DL,"Columbia, SC",177,29,2435.0
+CAE,MQ,"Columbia, SC",114,20,1466.0
+CAE,OH,"Columbia, SC",168,35,2937.0
+CAE,PT,"Columbia, SC",91,18,1652.0
+CAE,YX,"Columbia, SC",68,18,1184.0
+CAE,ZW,"Columbia, SC",87,11,1445.0
+CAK,G4,"Akron, OH",49,13,621.0
+CAK,OH,"Akron, OH",141,16,2331.0
+CAK,PT,"Akron, OH",1,0,14.0
+CAK,ZW,"Akron, OH",77,9,1344.0
+CDC,OO,"Cedar City, UT",53,5,750.0
+CDV,AS,"Cordova, AK",60,8,812.0
+CGI,OO,"Cape Girardeau, MO",62,6,787.0
+CHA,9E,"Chattanooga, TN",116,41,1651.0
+CHA,DL,"Chattanooga, TN",119,20,1388.0
+CHA,G4,"Chattanooga, TN",18,13,198.0
+CHA,MQ,"Chattanooga, TN",83,20,902.0
+CHA,OH,"Chattanooga, TN",63,9,892.0
+CHA,PT,"Chattanooga, TN",86,17,1594.0
+CHA,YX,"Chattanooga, TN",10,1,118.0
+CHA,ZW,"Chattanooga, TN",61,10,1142.0
+CHO,9E,"Charlottesville, VA",134,27,2499.0
+CHO,C5,"Charlottesville, VA",61,4,810.0
+CHO,DL,"Charlottesville, VA",21,3,266.0
+CHO,OH,"Charlottesville, VA",59,12,1288.0
+CHO,PT,"Charlottesville, VA",134,24,2494.0
+CHO,YX,"Charlottesville, VA",52,12,975.0
+CHO,ZW,"Charlottesville, VA",27,1,318.0
+CHS,9E,"Charleston, SC",200,44,3801.0
+CHS,AA,"Charleston, SC",377,92,6391.0
+CHS,AS,"Charleston, SC",30,12,702.0
+CHS,B6,"Charleston, SC",234,83,3628.0
+CHS,DL,"Charleston, SC",308,68,4839.0
+CHS,F9,"Charleston, SC",12,4,215.0
+CHS,G4,"Charleston, SC",42,29,714.0
+CHS,G7,"Charleston, SC",31,8,699.0
+CHS,MQ,"Charleston, SC",94,14,1344.0
+CHS,OH,"Charleston, SC",129,13,2557.0
+CHS,UA,"Charleston, SC",207,39,3445.0
+CHS,WN,"Charleston, SC",346,150,4046.0
+CHS,YV,"Charleston, SC",62,15,1004.0
+CHS,YX,"Charleston, SC",122,19,2020.0
+CID,9E,"Cedar Rapids/Iowa City, IA",96,11,1278.0
+CID,DL,"Cedar Rapids/Iowa City, IA",31,5,408.0
+CID,F9,"Cedar Rapids/Iowa City, IA",22,3,249.0
+CID,G4,"Cedar Rapids/Iowa City, IA",91,27,994.0
+CID,MQ,"Cedar Rapids/Iowa City, IA",36,10,440.0
+CID,OH,"Cedar Rapids/Iowa City, IA",62,15,862.0
+CID,OO,"Cedar Rapids/Iowa City, IA",201,30,3175.0
+CID,UA,"Cedar Rapids/Iowa City, IA",31,3,389.0
+CID,YV,"Cedar Rapids/Iowa City, IA",108,15,1286.0
+CID,ZW,"Cedar Rapids/Iowa City, IA",31,7,410.0
+CIU,OO,"Sault Ste. Marie, MI",62,6,650.0
+CKB,G4,"Clarksburg/Fairmont, WV",36,14,319.0
+CKB,OO,"Clarksburg/Fairmont, WV",73,11,879.0
+CLE,9E,"Cleveland, OH",343,70,5125.0
+CLE,AA,"Cleveland, OH",314,71,4183.0
+CLE,AS,"Cleveland, OH",31,12,572.0
+CLE,B6,"Cleveland, OH",85,11,1132.0
+CLE,DL,"Cleveland, OH",199,38,2506.0
+CLE,F9,"Cleveland, OH",257,72,3793.0
+CLE,G7,"Cleveland, OH",5,2,75.0
+CLE,MQ,"Cleveland, OH",58,9,834.0
+CLE,NK,"Cleveland, OH",322,46,4137.0
+CLE,OH,"Cleveland, OH",163,26,2697.0
+CLE,OO,"Cleveland, OH",139,28,2038.0
+CLE,UA,"Cleveland, OH",574,100,8068.0
+CLE,WN,"Cleveland, OH",358,99,3542.0
+CLE,YV,"Cleveland, OH",27,2,365.0
+CLE,YX,"Cleveland, OH",305,54,5156.0
+CLE,ZW,"Cleveland, OH",26,4,402.0
+CLL,MQ,"College Station/Bryan, TX",32,3,304.0
+CLL,OO,"College Station/Bryan, TX",61,8,857.0
+CLT,9E,"Charlotte, NC",260,77,6387.0
+CLT,AA,"Charlotte, NC",9039,3337,165407.0
+CLT,B6,"Charlotte, NC",59,20,1170.0
+CLT,DL,"Charlotte, NC",464,91,7935.0
+CLT,F9,"Charlotte, NC",133,46,2449.0
+CLT,MQ,"Charlotte, NC",214,44,5253.0
+CLT,NK,"Charlotte, NC",124,40,1825.0
+CLT,OH,"Charlotte, NC",5119,1226,130523.0
+CLT,OO,"Charlotte, NC",55,13,1150.0
+CLT,PT,"Charlotte, NC",1819,295,52330.0
+CLT,UA,"Charlotte, NC",167,39,2778.0
+CLT,WN,"Charlotte, NC",229,99,3724.0
+CLT,YV,"Charlotte, NC",130,25,2371.0
+CLT,YX,"Charlotte, NC",509,103,12659.0
+CMH,9E,"Columbus, OH",31,5,460.0
+CMH,AA,"Columbus, OH",286,58,4298.0
+CMH,AS,"Columbus, OH",31,7,529.0
+CMH,C5,"Columbus, OH",60,9,954.0
+CMH,DL,"Columbus, OH",168,25,2118.0
+CMH,F9,"Columbus, OH",30,6,370.0
+CMH,MQ,"Columbus, OH",195,23,2931.0
+CMH,NK,"Columbus, OH",111,20,1230.0
+CMH,OH,"Columbus, OH",144,50,2348.0
+CMH,OO,"Columbus, OH",282,46,4181.0
+CMH,UA,"Columbus, OH",124,43,1585.0
+CMH,WN,"Columbus, OH",897,224,8693.0
+CMH,YV,"Columbus, OH",70,16,855.0
+CMH,YX,"Columbus, OH",823,114,12968.0
+CMI,MQ,"Champaign/Urbana, IL",118,21,1349.0
+CMX,OO,"Hancock/Houghton, MI",55,8,733.0
+CNY,OO,"Moab, UT",63,12,1137.0
+COD,C5,"Cody, WY",87,23,1900.0
+COS,AA,"Colorado Springs, CO",93,23,1497.0
+COS,F9,"Colorado Springs, CO",39,15,764.0
+COS,OO,"Colorado Springs, CO",453,100,9119.0
+COS,UA,"Colorado Springs, CO",57,8,1078.0
+COS,WN,"Colorado Springs, CO",424,134,5296.0
+COS,YV,"Colorado Springs, CO",5,0,72.0
+COU,MQ,"Columbia, MO",60,6,793.0
+COU,OO,"Columbia, MO",86,17,1082.0
+CPR,OO,"Casper, WY",140,34,2570.0
+CRP,C5,"Corpus Christi, TX",155,17,2465.0
+CRP,MQ,"Corpus Christi, TX",136,24,1586.0
+CRP,WN,"Corpus Christi, TX",114,24,1377.0
+CRP,YV,"Corpus Christi, TX",58,12,845.0
+CRW,9E,"Charleston/Dunbar, WV",65,20,1263.0
+CRW,NK,"Charleston/Dunbar, WV",13,4,128.0
+CRW,OH,"Charleston/Dunbar, WV",133,34,2572.0
+CRW,ZW,"Charleston/Dunbar, WV",60,11,1030.0
+CSG,9E,"Columbus, GA",86,10,1459.0
+CSG,OO,"Columbus, GA",30,2,519.0
+CSG,PT,"Columbus, GA",61,13,1416.0
+CVG,9E,"Cincinnati, OH",518,71,6958.0
+CVG,AA,"Cincinnati, OH",119,28,1749.0
+CVG,AS,"Cincinnati, OH",31,3,410.0
+CVG,C5,"Cincinnati, OH",89,21,1250.0
+CVG,DL,"Cincinnati, OH",595,88,7183.0
+CVG,F9,"Cincinnati, OH",286,82,3974.0
+CVG,G4,"Cincinnati, OH",419,157,5347.0
+CVG,G7,"Cincinnati, OH",34,6,554.0
+CVG,MQ,"Cincinnati, OH",260,46,3653.0
+CVG,OH,"Cincinnati, OH",230,70,3773.0
+CVG,OO,"Cincinnati, OH",137,20,2442.0
+CVG,PT,"Cincinnati, OH",63,12,1104.0
+CVG,UA,"Cincinnati, OH",83,6,1059.0
+CVG,WN,"Cincinnati, OH",236,53,2314.0
+CVG,YV,"Cincinnati, OH",31,8,389.0
+CVG,YX,"Cincinnati, OH",288,43,4585.0
+CWA,9E,"Mosinee, WI",93,8,1357.0
+CWA,MQ,"Mosinee, WI",57,11,632.0
+CYS,OO,"Cheyenne, WY",62,13,938.0
+DAB,DL,"Daytona Beach, FL",100,20,1338.0
+DAB,OH,"Daytona Beach, FL",131,26,2293.0
+DAB,YV,"Daytona Beach, FL",5,2,76.0
+DAL,AS,"Dallas, TX",60,9,982.0
+DAL,DL,"Dallas, TX",143,19,1662.0
+DAL,WN,"Dallas, TX",5269,1916,55274.0
+DAY,9E,"Dayton, OH",44,6,647.0
+DAY,DL,"Dayton, OH",114,17,1400.0
+DAY,G4,"Dayton, OH",30,11,389.0
+DAY,MQ,"Dayton, OH",87,17,1149.0
+DAY,OH,"Dayton, OH",215,42,3360.0
+DAY,OO,"Dayton, OH",13,1,221.0
+DAY,PT,"Dayton, OH",122,11,2112.0
+DAY,UA,"Dayton, OH",2,1,34.0
+DAY,YX,"Dayton, OH",29,3,478.0
+DAY,ZW,"Dayton, OH",168,25,3028.0
+DBQ,MQ,"Dubuque, IA",62,10,751.0
+DCA,9E,"Washington, DC",158,24,3390.0
+DCA,AA,"Washington, DC",2254,615,49500.0
+DCA,AS,"Washington, DC",151,38,3902.0
+DCA,B6,"Washington, DC",896,228,16114.0
+DCA,DL,"Washington, DC",689,156,12674.0
+DCA,F9,"Washington, DC",93,15,1630.0
+DCA,G7,"Washington, DC",436,61,9687.0
+DCA,MQ,"Washington, DC",213,48,4471.0
+DCA,OH,"Washington, DC",2847,773,66814.0
+DCA,OO,"Washington, DC",136,22,2351.0
+DCA,UA,"Washington, DC",361,55,6922.0
+DCA,WN,"Washington, DC",1307,453,21541.0
+DCA,YV,"Washington, DC",69,20,1294.0
+DCA,YX,"Washington, DC",2357,462,51971.0
+DDC,OO,"Dodge City, KS",53,9,885.0
+DEC,OO,"Decatur, IL",104,17,1088.0
+DEN,AA,"Denver, CO",702,164,12602.0
+DEN,AS,"Denver, CO",187,50,3869.0
+DEN,B6,"Denver, CO",176,84,2915.0
+DEN,C5,"Denver, CO",633,200,13967.0
+DEN,DL,"Denver, CO",928,173,14409.0
+DEN,F9,"Denver, CO",1939,443,35220.0
+DEN,G4,"Denver, CO",53,21,955.0
+DEN,NK,"Denver, CO",124,24,1888.0
+DEN,OO,"Denver, CO",5445,1338,108675.0
+DEN,UA,"Denver, CO",7223,2264,137119.0
+DEN,WN,"Denver, CO",7059,3192,96041.0
+DFW,AA,"Dallas/Fort Worth, TX",12347,4239,200163.0
+DFW,AS,"Dallas/Fort Worth, TX",174,34,3441.0
+DFW,B6,"Dallas/Fort Worth, TX",61,11,1034.0
+DFW,DL,"Dallas/Fort Worth, TX",880,142,14646.0
+DFW,F9,"Dallas/Fort Worth, TX",400,114,7983.0
+DFW,MQ,"Dallas/Fort Worth, TX",4531,666,85763.0
+DFW,NK,"Dallas/Fort Worth, TX",794,171,13836.0
+DFW,OH,"Dallas/Fort Worth, TX",1,1,14.0
+DFW,OO,"Dallas/Fort Worth, TX",2755,381,61614.0
+DFW,UA,"Dallas/Fort Worth, TX",574,101,9743.0
+DFW,YV,"Dallas/Fort Worth, TX",1599,466,26929.0
+DFW,YX,"Dallas/Fort Worth, TX",10,1,185.0
+DHN,9E,"Dothan, AL",87,17,1630.0
+DIK,C5,"Dickinson, ND",50,14,980.0
+DLG,AS,"Dillingham, AK",31,5,312.0
+DLG,QX,"Dillingham, AK",30,6,293.0
+DLH,9E,"Duluth, MN",31,2,439.0
+DLH,OO,"Duluth, MN",89,5,1106.0
+DLH,ZW,"Duluth, MN",59,7,846.0
+DRO,F9,"Durango, CO",18,5,321.0
+DRO,OO,"Durango, CO",299,50,5823.0
+DRT,OO,"Del Rio, TX",62,10,1112.0
+DSM,9E,"Des Moines, IA",201,16,2709.0
+DSM,AA,"Des Moines, IA",172,26,2127.0
+DSM,DL,"Des Moines, IA",89,10,1016.0
+DSM,F9,"Des Moines, IA",26,4,370.0
+DSM,G4,"Des Moines, IA",202,46,2438.0
+DSM,MQ,"Des Moines, IA",130,16,1521.0
+DSM,OH,"Des Moines, IA",10,1,167.0
+DSM,OO,"Des Moines, IA",75,14,1114.0
+DSM,UA,"Des Moines, IA",142,26,2133.0
+DSM,WN,"Des Moines, IA",117,9,1113.0
+DSM,YV,"Des Moines, IA",62,8,675.0
+DSM,YX,"Des Moines, IA",54,7,729.0
+DSM,ZW,"Des Moines, IA",29,4,403.0
+DTW,9E,"Detroit, MI",1380,176,22752.0
+DTW,AA,"Detroit, MI",318,58,4356.0
+DTW,AS,"Detroit, MI",60,9,873.0
+DTW,B6,"Detroit, MI",122,39,1747.0
+DTW,C5,"Detroit, MI",24,9,480.0
+DTW,DL,"Detroit, MI",4838,917,71348.0
+DTW,F9,"Detroit, MI",104,26,1530.0
+DTW,G7,"Detroit, MI",5,0,92.0
+DTW,MQ,"Detroit, MI",84,12,1322.0
+DTW,NK,"Detroit, MI",741,69,8714.0
+DTW,OH,"Detroit, MI",123,22,2113.0
+DTW,OO,"Detroit, MI",2167,335,35738.0
+DTW,UA,"Detroit, MI",142,29,1875.0
+DTW,WN,"Detroit, MI",327,68,3266.0
+DTW,YX,"Detroit, MI",393,66,6579.0
+DTW,ZW,"Detroit, MI",30,4,562.0
+DVL,OO,"Devils Lake, ND",57,8,874.0
+EAR,OO,"Kearney, NE",53,2,710.0
+EAT,QX,"Wenatchee, WA",62,6,513.0
+EAU,OO,"Eau Claire, WI",38,4,494.0
+ECP,AA,"Panama City, FL",10,5,158.0
+ECP,C5,"Panama City, FL",62,14,1041.0
+ECP,DL,"Panama City, FL",214,35,2642.0
+ECP,OH,"Panama City, FL",66,11,1204.0
+ECP,OO,"Panama City, FL",6,1,99.0
+ECP,WN,"Panama City, FL",350,82,3360.0
+ECP,YV,"Panama City, FL",58,16,841.0
+ECP,YX,"Panama City, FL",24,0,352.0
+ECP,ZW,"Panama City, FL",5,1,86.0
+EGE,AA,"Eagle, CO",61,10,780.0
+EGE,OO,"Eagle, CO",90,16,1796.0
+EKO,OO,"Elko, NV",31,1,505.0
+ELM,G4,"Elmira/Corning, NY",23,8,220.0
+ELM,OO,"Elmira/Corning, NY",62,3,742.0
+ELP,AA,"El Paso, TX",135,40,2063.0
+ELP,AS,"El Paso, TX",31,14,480.0
+ELP,C5,"El Paso, TX",145,33,2772.0
+ELP,DL,"El Paso, TX",60,6,912.0
+ELP,F9,"El Paso, TX",32,5,500.0
+ELP,G4,"El Paso, TX",10,5,174.0
+ELP,MQ,"El Paso, TX",148,16,2221.0
+ELP,OO,"El Paso, TX",153,12,2463.0
+ELP,UA,"El Paso, TX",28,5,450.0
+ELP,WN,"El Paso, TX",697,183,7726.0
+ELP,YV,"El Paso, TX",180,39,2680.0
+ERI,PT,"Erie, PA",62,4,852.0
+ERI,ZW,"Erie, PA",60,12,1028.0
+ESC,OO,"Escanaba, MI",62,6,660.0
+EUG,AA,"Eugene, OR",64,22,921.0
+EUG,G4,"Eugene, OR",51,15,515.0
+EUG,OO,"Eugene, OR",238,20,3260.0
+EUG,QX,"Eugene, OR",202,24,2458.0
+EUG,UA,"Eugene, OR",173,36,2424.0
+EUG,WN,"Eugene, OR",124,42,1373.0
+EVV,9E,"Evansville, IN",35,6,715.0
+EVV,DL,"Evansville, IN",31,2,448.0
+EVV,G4,"Evansville, IN",18,6,163.0
+EVV,MQ,"Evansville, IN",62,8,910.0
+EVV,OO,"Evansville, IN",22,4,293.0
+EVV,PT,"Evansville, IN",62,7,1083.0
+EWN,OH,"New Bern/Morehead/Beaufort, NC",107,19,1593.0
+EWR,9E,"Newark, NJ",102,21,2390.0
+EWR,AA,"Newark, NJ",744,249,15942.0
+EWR,AS,"Newark, NJ",305,81,8317.0
+EWR,B6,"Newark, NJ",534,100,12711.0
+EWR,DL,"Newark, NJ",463,102,8262.0
+EWR,G4,"Newark, NJ",75,26,1535.0
+EWR,G7,"Newark, NJ",1470,325,40265.0
+EWR,NK,"Newark, NJ",727,163,15161.0
+EWR,OO,"Newark, NJ",52,10,1073.0
+EWR,UA,"Newark, NJ",4406,1458,114381.0
+EWR,YX,"Newark, NJ",2589,500,70001.0
+EYW,AA,"Key West, FL",193,47,2635.0
+EYW,DL,"Key West, FL",151,34,1934.0
+EYW,G4,"Key West, FL",57,14,604.0
+EYW,MQ,"Key West, FL",110,8,1396.0
+EYW,YX,"Key West, FL",116,31,2058.0
+FAI,AS,"Fairbanks, AK",267,25,3608.0
+FAI,DL,"Fairbanks, AK",93,12,1118.0
+FAI,QX,"Fairbanks, AK",79,8,860.0
+FAI,UA,"Fairbanks, AK",31,8,411.0
+FAR,DL,"Fargo, ND",31,2,341.0
+FAR,F9,"Fargo, ND",23,5,325.0
+FAR,G4,"Fargo, ND",54,14,700.0
+FAR,MQ,"Fargo, ND",60,10,807.0
+FAR,OO,"Fargo, ND",311,55,4636.0
+FAR,ZW,"Fargo, ND",30,5,435.0
+FAT,AA,"Fresno, CA",124,21,1674.0
+FAT,AS,"Fresno, CA",30,6,420.0
+FAT,G4,"Fresno, CA",58,27,853.0
+FAT,OO,"Fresno, CA",481,61,7738.0
+FAT,QX,"Fresno, CA",23,3,262.0
+FAT,UA,"Fresno, CA",88,17,1098.0
+FAT,WN,"Fresno, CA",133,33,1685.0
+FAT,YV,"Fresno, CA",57,14,778.0
+FAY,9E,"Fayetteville, NC",35,3,580.0
+FAY,DL,"Fayetteville, NC",31,1,427.0
+FAY,MQ,"Fayetteville, NC",58,2,785.0
+FAY,OH,"Fayetteville, NC",88,17,1497.0
+FAY,OO,"Fayetteville, NC",11,5,155.0
+FAY,PT,"Fayetteville, NC",50,9,1130.0
+FAY,YV,"Fayetteville, NC",2,0,20.0
+FCA,AA,"Kalispell, MT",71,25,1154.0
+FCA,DL,"Kalispell, MT",83,8,1266.0
+FCA,F9,"Kalispell, MT",9,6,144.0
+FCA,G4,"Kalispell, MT",35,13,544.0
+FCA,OO,"Kalispell, MT",205,19,3474.0
+FCA,QX,"Kalispell, MT",95,11,1232.0
+FCA,UA,"Kalispell, MT",92,14,1443.0
+FCA,YV,"Kalispell, MT",10,1,130.0
+FLG,OO,"Flagstaff, AZ",161,21,2721.0
+FLL,AA,"Fort Lauderdale, FL",469,120,8189.0
+FLL,AS,"Fort Lauderdale, FL",30,2,672.0
+FLL,B6,"Fort Lauderdale, FL",1334,470,23252.0
+FLL,DL,"Fort Lauderdale, FL",852,161,14753.0
+FLL,F9,"Fort Lauderdale, FL",112,31,1932.0
+FLL,G4,"Fort Lauderdale, FL",298,99,5569.0
+FLL,NK,"Fort Lauderdale, FL",1677,395,25546.0
+FLL,UA,"Fort Lauderdale, FL",424,78,8569.0
+FLL,WN,"Fort Lauderdale, FL",1270,360,21323.0
+FLO,PT,"Florence, SC",61,4,1188.0
+FNT,G4,"Flint, MI",109,40,1221.0
+FNT,MQ,"Flint, MI",62,11,991.0
+FNT,OH,"Flint, MI",58,10,749.0
+FNT,ZW,"Flint, MI",59,11,743.0
+FOD,OO,"Fort Dodge, IA",39,7,459.0
+FSD,9E,"Sioux Falls, SD",33,9,492.0
+FSD,DL,"Sioux Falls, SD",60,5,865.0
+FSD,F9,"Sioux Falls, SD",25,6,354.0
+FSD,G4,"Sioux Falls, SD",103,37,1471.0
+FSD,MQ,"Sioux Falls, SD",59,13,809.0
+FSD,OO,"Sioux Falls, SD",200,40,3217.0
+FSD,UA,"Sioux Falls, SD",30,0,371.0
+FSD,YV,"Sioux Falls, SD",93,31,1214.0
+FSD,YX,"Sioux Falls, SD",29,4,502.0
+FSD,ZW,"Sioux Falls, SD",47,4,852.0
+FSM,MQ,"Fort Smith, AR",54,9,578.0
+FSM,OO,"Fort Smith, AR",62,4,902.0
+FWA,G4,"Fort Wayne, IN",85,42,943.0
+FWA,OH,"Fort Wayne, IN",31,2,420.0
+FWA,OO,"Fort Wayne, IN",331,61,4572.0
+FWA,PT,"Fort Wayne, IN",62,19,950.0
+GCC,OO,"Gillette, WY",54,3,639.0
+GCK,MQ,"Garden City, KS",62,11,650.0
+GEG,AA,"Spokane, WA",62,11,827.0
+GEG,AS,"Spokane, WA",209,26,3178.0
+GEG,DL,"Spokane, WA",241,44,2927.0
+GEG,F9,"Spokane, WA",7,3,101.0
+GEG,G4,"Spokane, WA",27,12,325.0
+GEG,OO,"Spokane, WA",330,31,4468.0
+GEG,QX,"Spokane, WA",557,55,5930.0
+GEG,UA,"Spokane, WA",92,9,1164.0
+GEG,WN,"Spokane, WA",345,86,3107.0
+GFK,G4,"Grand Forks, ND",9,1,87.0
+GFK,OO,"Grand Forks, ND",108,14,1274.0
+GGG,MQ,"Longview, TX",62,5,705.0
+GJT,F9,"Grand Junction, CO",8,2,278.0
+GJT,G4,"Grand Junction, CO",18,6,229.0
+GJT,MQ,"Grand Junction, CO",92,14,1094.0
+GJT,OO,"Grand Junction, CO",147,41,3378.0
+GJT,UA,"Grand Junction, CO",35,5,499.0
+GNV,9E,"Gainesville, FL",1,0,11.0
+GNV,DL,"Gainesville, FL",144,28,1794.0
+GNV,MQ,"Gainesville, FL",61,19,668.0
+GNV,OH,"Gainesville, FL",101,24,1473.0
+GPT,9E,"Gulfport/Biloxi, MS",30,5,376.0
+GPT,C5,"Gulfport/Biloxi, MS",62,7,808.0
+GPT,DL,"Gulfport/Biloxi, MS",81,11,1118.0
+GPT,G4,"Gulfport/Biloxi, MS",9,4,104.0
+GPT,MQ,"Gulfport/Biloxi, MS",31,6,390.0
+GPT,OH,"Gulfport/Biloxi, MS",56,10,748.0
+GPT,YV,"Gulfport/Biloxi, MS",56,15,771.0
+GRB,DL,"Green Bay, WI",30,2,400.0
+GRB,F9,"Green Bay, WI",13,5,133.0
+GRB,MQ,"Green Bay, WI",92,20,1107.0
+GRB,OO,"Green Bay, WI",219,26,2827.0
+GRB,ZW,"Green Bay, WI",22,0,244.0
+GRI,G4,"Grand Island, NE",18,10,169.0
+GRI,MQ,"Grand Island, NE",62,10,669.0
+GRK,MQ,"Killeen, TX",107,23,1500.0
+GRK,OO,"Killeen, TX",31,0,562.0
+GRK,YV,"Killeen, TX",21,4,348.0
+GRR,9E,"Grand Rapids, MI",64,9,831.0
+GRR,AA,"Grand Rapids, MI",107,29,1515.0
+GRR,DL,"Grand Rapids, MI",280,24,3259.0
+GRR,F9,"Grand Rapids, MI",34,5,541.0
+GRR,G4,"Grand Rapids, MI",159,33,1940.0
+GRR,G7,"Grand Rapids, MI",84,11,1358.0
+GRR,MQ,"Grand Rapids, MI",120,15,1694.0
+GRR,OH,"Grand Rapids, MI",68,16,1024.0
+GRR,OO,"Grand Rapids, MI",126,23,1681.0
+GRR,PT,"Grand Rapids, MI",35,4,547.0
+GRR,UA,"Grand Rapids, MI",116,21,1638.0
+GRR,WN,"Grand Rapids, MI",149,41,1439.0
+GRR,YV,"Grand Rapids, MI",31,0,340.0
+GRR,YX,"Grand Rapids, MI",32,3,617.0
+GSO,9E,"Greensboro/High Point, NC",97,25,1436.0
+GSO,AA,"Greensboro/High Point, NC",30,2,449.0
+GSO,DL,"Greensboro/High Point, NC",200,30,2620.0
+GSO,G4,"Greensboro/High Point, NC",6,5,76.0
+GSO,G7,"Greensboro/High Point, NC",28,4,506.0
+GSO,MQ,"Greensboro/High Point, NC",145,39,1932.0
+GSO,OH,"Greensboro/High Point, NC",176,32,3063.0
+GSO,PT,"Greensboro/High Point, NC",116,13,1914.0
+GSO,YX,"Greensboro/High Point, NC",132,30,2083.0
+GSO,ZW,"Greensboro/High Point, NC",91,18,1635.0
+GSP,9E,"Greer, SC",86,15,1259.0
+GSP,AA,"Greer, SC",59,16,913.0
+GSP,DL,"Greer, SC",205,35,3056.0
+GSP,G4,"Greer, SC",27,17,384.0
+GSP,MQ,"Greer, SC",83,16,1125.0
+GSP,OH,"Greer, SC",260,51,5530.0
+GSP,OO,"Greer, SC",136,19,1975.0
+GSP,PT,"Greer, SC",88,16,1644.0
+GSP,WN,"Greer, SC",93,21,1414.0
+GSP,YV,"Greer, SC",31,4,387.0
+GSP,YX,"Greer, SC",77,12,1228.0
+GST,AS,"Gustavus, AK",30,3,446.0
+GTF,G4,"Great Falls, MT",8,6,74.0
+GTF,OO,"Great Falls, MT",115,11,1449.0
+GTF,QX,"Great Falls, MT",31,5,296.0
+GTF,UA,"Great Falls, MT",30,4,451.0
+GTR,9E,"Columbus, MS",82,14,1411.0
+GUC,OO,"Gunnison, CO",89,18,2681.0
+GUC,YV,"Gunnison, CO",10,1,144.0
+GUM,UA,"Guam, TT",67,6,951.0
+HDN,OO,"Hayden, CO",90,19,2209.0
+HDN,WN,"Hayden, CO",31,8,380.0
+HGR,G4,"Hagerstown, MD",27,10,320.0
+HHH,G7,"Hilton Head, SC",39,8,729.0
+HHH,MQ,"Hilton Head, SC",5,4,59.0
+HHH,YX,"Hilton Head, SC",218,66,3280.0
+HIB,OO,"Hibbing, MN",54,1,484.0
+HLN,OO,"Helena, MT",93,1,1042.0
+HLN,QX,"Helena, MT",31,5,293.0
+HNL,AA,"Honolulu, HI",214,9,3625.0
+HNL,AS,"Honolulu, HI",248,59,5646.0
+HNL,DL,"Honolulu, HI",220,25,3863.0
+HNL,HA,"Honolulu, HI",2663,476,37137.0
+HNL,UA,"Honolulu, HI",535,133,10183.0
+HNL,WN,"Honolulu, HI",1047,247,15543.0
+HOB,C5,"Hobbs, NM",45,9,569.0
+HOU,DL,"Houston, TX",84,18,923.0
+HOU,F9,"Houston, TX",34,20,475.0
+HOU,G4,"Houston, TX",45,13,573.0
+HOU,MQ,"Houston, TX",10,3,149.0
+HOU,WN,"Houston, TX",4093,1364,39725.0
+HOU,YV,"Houston, TX",179,48,2303.0
+HPN,9E,"White Plains, NY",50,8,1109.0
+HPN,B6,"White Plains, NY",422,111,7329.0
+HPN,DL,"White Plains, NY",59,14,998.0
+HPN,OH,"White Plains, NY",242,52,5066.0
+HPN,OO,"White Plains, NY",371,95,7961.0
+HRL,C5,"Harlingen/San Benito, TX",93,6,1333.0
+HRL,F9,"Harlingen/San Benito, TX",11,1,141.0
+HRL,OO,"Harlingen/San Benito, TX",92,15,1384.0
+HRL,WN,"Harlingen/San Benito, TX",232,40,1992.0
+HSV,C5,"Huntsville, AL",89,7,1450.0
+HSV,DL,"Huntsville, AL",174,34,2307.0
+HSV,F9,"Huntsville, AL",9,3,144.0
+HSV,MQ,"Huntsville, AL",100,15,1231.0
+HSV,OH,"Huntsville, AL",160,45,2350.0
+HSV,OO,"Huntsville, AL",191,42,2625.0
+HSV,PT,"Huntsville, AL",30,3,465.0
+HSV,YV,"Huntsville, AL",1,0,9.0
+HSV,YX,"Huntsville, AL",10,4,161.0
+HTS,G4,"Ashland, WV",84,37,750.0
+HTS,PT,"Ashland, WV",61,13,921.0
+HYA,B6,"Hyannis, MA",30,10,427.0
+HYS,OO,"Hays, KS",63,14,871.0
+IAD,9E,"Washington, DC",83,10,1679.0
+IAD,AA,"Washington, DC",114,17,2091.0
+IAD,AS,"Washington, DC",108,17,2412.0
+IAD,C5,"Washington, DC",775,162,18924.0
+IAD,DL,"Washington, DC",221,33,3531.0
+IAD,G4,"Washington, DC",36,10,512.0
+IAD,G7,"Washington, DC",273,48,6804.0
+IAD,OH,"Washington, DC",76,14,1874.0
+IAD,OO,"Washington, DC",251,44,4231.0
+IAD,UA,"Washington, DC",2635,662,50745.0
+IAD,WN,"Washington, DC",150,39,1781.0
+IAD,YV,"Washington, DC",748,148,14927.0
+IAD,YX,"Washington, DC",279,47,5438.0
+IAD,ZW,"Washington, DC",508,83,12135.0
+IAG,G4,"Niagara Falls, NY",36,13,385.0
+IAH,AA,"Houston, TX",512,109,8278.0
+IAH,AS,"Houston, TX",59,15,1110.0
+IAH,B6,"Houston, TX",61,16,914.0
+IAH,C5,"Houston, TX",2151,353,41291.0
+IAH,DL,"Houston, TX",561,66,7648.0
+IAH,F9,"Houston, TX",96,34,1494.0
+IAH,MQ,"Houston, TX",91,14,1532.0
+IAH,NK,"Houston, TX",610,99,8098.0
+IAH,OO,"Houston, TX",1032,175,18404.0
+IAH,UA,"Houston, TX",5007,1172,88637.0
+IAH,WN,"Houston, TX",551,136,6290.0
+IAH,YV,"Houston, TX",1716,341,27101.0
+IAH,YX,"Houston, TX",104,13,1812.0
+ICT,AA,"Wichita, KS",107,34,1263.0
+ICT,C5,"Wichita, KS",64,10,980.0
+ICT,DL,"Wichita, KS",92,17,979.0
+ICT,G4,"Wichita, KS",67,20,727.0
+ICT,MQ,"Wichita, KS",61,11,863.0
+ICT,OO,"Wichita, KS",228,34,3749.0
+ICT,QX,"Wichita, KS",30,6,412.0
+ICT,UA,"Wichita, KS",30,4,326.0
+ICT,WN,"Wichita, KS",149,23,1568.0
+ICT,YV,"Wichita, KS",39,5,420.0
+ICT,YX,"Wichita, KS",29,4,480.0
+IDA,C5,"Idaho Falls, ID",31,4,490.0
+IDA,G4,"Idaho Falls, ID",73,30,796.0
+IDA,OO,"Idaho Falls, ID",305,28,4758.0
+IDA,QX,"Idaho Falls, ID",61,1,628.0
+ILM,9E,"Wilmington, NC",114,40,2245.0
+ILM,AA,"Wilmington, NC",94,19,1638.0
+ILM,DL,"Wilmington, NC",49,7,729.0
+ILM,G7,"Wilmington, NC",56,10,915.0
+ILM,MQ,"Wilmington, NC",61,8,907.0
+ILM,OH,"Wilmington, NC",176,45,3404.0
+ILM,OO,"Wilmington, NC",5,1,69.0
+ILM,PT,"Wilmington, NC",90,8,1605.0
+ILM,YV,"Wilmington, NC",5,2,75.0
+ILM,YX,"Wilmington, NC",151,43,2610.0
+IMT,OO,"Iron Mountain/Kingsfd, MI",62,8,568.0
+IND,9E,"Indianapolis, IN",175,25,2599.0
+IND,AA,"Indianapolis, IN",362,89,5390.0
+IND,AS,"Indianapolis, IN",60,12,843.0
+IND,DL,"Indianapolis, IN",280,43,4104.0
+IND,F9,"Indianapolis, IN",56,13,768.0
+IND,G4,"Indianapolis, IN",188,44,2486.0
+IND,MQ,"Indianapolis, IN",168,24,2307.0
+IND,NK,"Indianapolis, IN",93,28,1208.0
+IND,OH,"Indianapolis, IN",68,10,1174.0
+IND,OO,"Indianapolis, IN",182,32,2831.0
+IND,UA,"Indianapolis, IN",176,32,2286.0
+IND,WN,"Indianapolis, IN",721,237,7523.0
+IND,YV,"Indianapolis, IN",5,0,72.0
+IND,YX,"Indianapolis, IN",1020,127,15331.0
+INL,OO,"International Falls, MN",55,9,544.0
+ISP,F9,"Islip, NY",134,34,1887.0
+ISP,PT,"Islip, NY",56,7,865.0
+ISP,WN,"Islip, NY",217,43,2257.0
+ITH,9E,"Ithaca/Cortland, NY",10,0,114.0
+ITH,G7,"Ithaca/Cortland, NY",52,5,778.0
+ITH,OO,"Ithaca/Cortland, NY",21,0,326.0
+ITH,PT,"Ithaca/Cortland, NY",58,7,757.0
+ITO,HA,"Hilo, HI",407,60,3697.0
+ITO,UA,"Hilo, HI",31,12,501.0
+ITO,WN,"Hilo, HI",124,11,1214.0
+JAC,AA,"Jackson, WY",96,23,1572.0
+JAC,AS,"Jackson, WY",23,5,391.0
+JAC,DL,"Jackson, WY",128,19,1939.0
+JAC,OO,"Jackson, WY",250,37,4598.0
+JAC,UA,"Jackson, WY",196,27,3314.0
+JAN,C5,"Jackson/Vicksburg, MS",62,7,927.0
+JAN,DL,"Jackson/Vicksburg, MS",174,31,2036.0
+JAN,MQ,"Jackson/Vicksburg, MS",62,19,779.0
+JAN,OH,"Jackson/Vicksburg, MS",106,23,1760.0
+JAN,OO,"Jackson/Vicksburg, MS",110,24,1567.0
+JAN,WN,"Jackson/Vicksburg, MS",207,67,1999.0
+JAX,AA,"Jacksonville, FL",359,107,5111.0
+JAX,B6,"Jacksonville, FL",272,88,4003.0
+JAX,C5,"Jacksonville, FL",31,1,449.0
+JAX,DL,"Jacksonville, FL",403,92,5692.0
+JAX,F9,"Jacksonville, FL",43,8,641.0
+JAX,G4,"Jacksonville, FL",68,45,822.0
+JAX,MQ,"Jacksonville, FL",141,28,1816.0
+JAX,OH,"Jacksonville, FL",230,53,3944.0
+JAX,OO,"Jacksonville, FL",31,6,462.0
+JAX,UA,"Jacksonville, FL",233,50,2997.0
+JAX,WN,"Jacksonville, FL",308,98,3691.0
+JAX,YV,"Jacksonville, FL",34,8,444.0
+JAX,YX,"Jacksonville, FL",271,49,4059.0
+JFK,9E,"New York, NY",1889,377,57627.0
+JFK,AA,"New York, NY",1330,291,36205.0
+JFK,AS,"New York, NY",372,40,12432.0
+JFK,B6,"New York, NY",3970,1688,110028.0
+JFK,DL,"New York, NY",2265,624,65622.0
+JFK,HA,"New York, NY",31,10,719.0
+JFK,UA,"New York, NY",120,32,3889.0
+JFK,YX,"New York, NY",1473,317,46149.0
+JLN,OO,"Joplin, MO",52,18,906.0
+JMS,OO,"Jamestown, ND",68,5,1009.0
+JNU,AS,"Juneau, AK",485,73,6657.0
+JNU,DL,"Juneau, AK",30,5,393.0
+JST,OO,"Johnstown, PA",61,8,645.0
+KOA,AA,"Kona, HI",92,11,1158.0
+KOA,AS,"Kona, HI",154,32,2534.0
+KOA,DL,"Kona, HI",54,4,770.0
+KOA,HA,"Kona, HI",671,91,6960.0
+KOA,UA,"Kona, HI",226,29,3000.0
+KOA,WN,"Kona, HI",341,79,3690.0
+KTN,AS,"Ketchikan, AK",244,28,3296.0
+KTN,OO,"Ketchikan, AK",31,6,383.0
+LAN,9E,"Lansing, MI",70,4,830.0
+LAN,MQ,"Lansing, MI",61,13,770.0
+LAN,OH,"Lansing, MI",25,7,413.0
+LAR,OO,"Laramie, WY",57,7,915.0
+LAS,AA,"Las Vegas, NV",1215,289,25742.0
+LAS,AS,"Las Vegas, NV",425,84,9654.0
+LAS,B6,"Las Vegas, NV",266,102,5172.0
+LAS,DL,"Las Vegas, NV",1206,217,23511.0
+LAS,F9,"Las Vegas, NV",1337,316,26804.0
+LAS,G4,"Las Vegas, NV",805,234,18582.0
+LAS,HA,"Las Vegas, NV",111,24,1763.0
+LAS,NK,"Las Vegas, NV",2123,651,40068.0
+LAS,OO,"Las Vegas, NV",166,40,3904.0
+LAS,QX,"Las Vegas, NV",48,9,1162.0
+LAS,UA,"Las Vegas, NV",1097,254,23386.0
+LAS,WN,"Las Vegas, NV",6550,3094,108902.0
+LAW,MQ,"Lawton/Fort Sill, OK",92,15,918.0
+LAX,AA,"Los Angeles, CA",2483,514,49271.0
+LAX,AS,"Los Angeles, CA",691,96,16843.0
+LAX,B6,"Los Angeles, CA",911,258,18160.0
+LAX,DL,"Los Angeles, CA",2898,587,47804.0
+LAX,G4,"Los Angeles, CA",215,46,3138.0
+LAX,HA,"Los Angeles, CA",216,30,3179.0
+LAX,NK,"Los Angeles, CA",891,139,14043.0
+LAX,OO,"Los Angeles, CA",3796,550,67628.0
+LAX,QX,"Los Angeles, CA",35,3,772.0
+LAX,UA,"Los Angeles, CA",2323,417,46172.0
+LAX,WN,"Los Angeles, CA",2347,614,32353.0
+LBB,C5,"Lubbock, TX",62,8,1044.0
+LBB,MQ,"Lubbock, TX",26,6,406.0
+LBB,OO,"Lubbock, TX",112,11,1687.0
+LBB,WN,"Lubbock, TX",229,39,2239.0
+LBB,YV,"Lubbock, TX",133,24,2081.0
+LBE,NK,"Latrobe, PA",93,16,979.0
+LBF,OO,"North Platte, NE",57,14,1269.0
+LBL,OO,"Liberal, KS",53,10,645.0
+LCH,C5,"Lake Charles, LA",62,8,811.0
+LCH,MQ,"Lake Charles, LA",92,20,1178.0
+LCK,G4,"Columbus, OH",156,60,1820.0
+LEX,9E,"Lexington, KY",71,19,1184.0
+LEX,DL,"Lexington, KY",121,12,1803.0
+LEX,G4,"Lexington, KY",95,38,1206.0
+LEX,MQ,"Lexington, KY",89,10,1090.0
+LEX,OH,"Lexington, KY",61,3,1307.0
+LEX,OO,"Lexington, KY",114,24,2408.0
+LEX,PT,"Lexington, KY",112,19,2049.0
+LEX,YX,"Lexington, KY",126,16,1828.0
+LEX,ZW,"Lexington, KY",31,1,631.0
+LFT,9E,"Lafayette, LA",90,9,1666.0
+LFT,C5,"Lafayette, LA",154,8,2834.0
+LFT,MQ,"Lafayette, LA",62,21,977.0
+LFT,OH,"Lafayette, LA",54,16,979.0
+LFT,OO,"Lafayette, LA",83,20,1482.0
+LFT,YV,"Lafayette, LA",1,0,13.0
+LGA,9E,"New York, NY",2978,614,84064.0
+LGA,AA,"New York, NY",1711,519,44705.0
+LGA,B6,"New York, NY",1280,413,32652.0
+LGA,DL,"New York, NY",2082,579,54712.0
+LGA,F9,"New York, NY",88,48,2487.0
+LGA,G7,"New York, NY",128,27,3706.0
+LGA,NK,"New York, NY",369,92,7973.0
+LGA,OO,"New York, NY",85,23,2367.0
+LGA,UA,"New York, NY",517,84,11795.0
+LGA,WN,"New York, NY",1022,328,24730.0
+LGA,YV,"New York, NY",266,58,6565.0
+LGA,YX,"New York, NY",3161,644,85193.0
+LGB,HA,"Long Beach, CA",62,0,835.0
+LGB,OO,"Long Beach, CA",184,17,2974.0
+LGB,WN,"Long Beach, CA",1034,337,13026.0
+LGB,YV,"Long Beach, CA",25,2,537.0
+LIH,AA,"Lihue, HI",92,10,1169.0
+LIH,AS,"Lihue, HI",123,19,1696.0
+LIH,DL,"Lihue, HI",54,5,591.0
+LIH,HA,"Lihue, HI",685,121,5731.0
+LIH,UA,"Lihue, HI",159,15,1876.0
+LIH,WN,"Lihue, HI",309,57,3209.0
+LIT,AA,"Little Rock, AR",57,6,706.0
+LIT,C5,"Little Rock, AR",93,9,1418.0
+LIT,DL,"Little Rock, AR",171,33,2364.0
+LIT,F9,"Little Rock, AR",21,6,265.0
+LIT,G4,"Little Rock, AR",35,19,482.0
+LIT,MQ,"Little Rock, AR",213,49,3003.0
+LIT,OH,"Little Rock, AR",45,8,711.0
+LIT,OO,"Little Rock, AR",206,52,3443.0
+LIT,WN,"Little Rock, AR",199,24,1842.0
+LIT,YV,"Little Rock, AR",31,5,466.0
+LNK,C5,"Lincoln, NE",89,18,1548.0
+LNK,ZW,"Lincoln, NE",78,7,1326.0
+LRD,C5,"Laredo, TX",62,9,910.0
+LRD,G4,"Laredo, TX",9,3,118.0
+LRD,MQ,"Laredo, TX",58,13,768.0
+LRD,OO,"Laredo, TX",61,7,873.0
+LSE,MQ,"La Crosse, WI",61,8,663.0
+LSE,OO,"La Crosse, WI",62,8,785.0
+LWB,OO,"Lewisburg, WV",62,14,677.0
+LWS,OO,"Lewiston, ID",89,8,1115.0
+LYH,OH,"Lynchburg, VA",24,1,350.0
+LYH,PT,"Lynchburg, VA",143,17,2783.0
+MAF,C5,"Midland/Odessa, TX",32,4,484.0
+MAF,MQ,"Midland/Odessa, TX",10,4,164.0
+MAF,OO,"Midland/Odessa, TX",122,25,1643.0
+MAF,UA,"Midland/Odessa, TX",30,3,343.0
+MAF,WN,"Midland/Odessa, TX",337,61,3375.0
+MAF,YV,"Midland/Odessa, TX",271,60,4018.0
+MBS,9E,"Saginaw/Bay City/Midland, MI",62,10,950.0
+MBS,OO,"Saginaw/Bay City/Midland, MI",67,13,861.0
+MCI,9E,"Kansas City, MO",34,4,464.0
+MCI,AA,"Kansas City, MO",420,91,5472.0
+MCI,AS,"Kansas City, MO",62,2,884.0
+MCI,B6,"Kansas City, MO",62,14,708.0
+MCI,DL,"Kansas City, MO",426,40,5143.0
+MCI,F9,"Kansas City, MO",32,10,380.0
+MCI,G4,"Kansas City, MO",23,6,285.0
+MCI,MQ,"Kansas City, MO",84,7,916.0
+MCI,NK,"Kansas City, MO",92,12,1108.0
+MCI,OH,"Kansas City, MO",69,10,1018.0
+MCI,OO,"Kansas City, MO",156,34,2419.0
+MCI,UA,"Kansas City, MO",252,48,3959.0
+MCI,WN,"Kansas City, MO",1667,517,16382.0
+MCI,YV,"Kansas City, MO",124,16,1561.0
+MCI,YX,"Kansas City, MO",359,58,5297.0
+MCO,AA,"Orlando, FL",1461,439,28436.0
+MCO,AS,"Orlando, FL",182,58,3800.0
+MCO,B6,"Orlando, FL",1317,452,25974.0
+MCO,DL,"Orlando, FL",1618,381,32432.0
+MCO,F9,"Orlando, FL",1412,504,28218.0
+MCO,HA,"Orlando, FL",14,8,292.0
+MCO,NK,"Orlando, FL",1976,540,36668.0
+MCO,UA,"Orlando, FL",938,196,18202.0
+MCO,WN,"Orlando, FL",3085,1396,46060.0
+MCW,OO,"Mason City, IA",39,8,410.0
+MDT,AA,"Harrisburg, PA",57,13,775.0
+MDT,DL,"Harrisburg, PA",82,10,1060.0
+MDT,F9,"Harrisburg, PA",9,1,105.0
+MDT,G4,"Harrisburg, PA",94,43,1223.0
+MDT,G7,"Harrisburg, PA",59,8,949.0
+MDT,MQ,"Harrisburg, PA",56,8,794.0
+MDT,OH,"Harrisburg, PA",74,19,1354.0
+MDT,OO,"Harrisburg, PA",63,9,1006.0
+MDT,PT,"Harrisburg, PA",173,16,2930.0
+MDT,UA,"Harrisburg, PA",30,7,368.0
+MDT,ZW,"Harrisburg, PA",23,5,341.0
+MDW,DL,"Chicago, IL",81,18,1143.0
+MDW,F9,"Chicago, IL",230,60,3752.0
+MDW,G4,"Chicago, IL",34,12,491.0
+MDW,OO,"Chicago, IL",175,31,2676.0
+MDW,WN,"Chicago, IL",7035,3234,81503.0
+MEI,OO,"Meridian, MS",73,11,776.0
+MEM,9E,"Memphis, TN",71,4,1046.0
+MEM,AA,"Memphis, TN",333,91,5264.0
+MEM,C5,"Memphis, TN",41,10,787.0
+MEM,DL,"Memphis, TN",286,54,4095.0
+MEM,F9,"Memphis, TN",35,15,472.0
+MEM,G4,"Memphis, TN",115,63,1568.0
+MEM,MQ,"Memphis, TN",1,0,15.0
+MEM,NK,"Memphis, TN",59,21,630.0
+MEM,OH,"Memphis, TN",115,24,1993.0
+MEM,OO,"Memphis, TN",249,35,3861.0
+MEM,UA,"Memphis, TN",54,13,889.0
+MEM,WN,"Memphis, TN",244,89,2596.0
+MEM,YV,"Memphis, TN",33,13,533.0
+MEM,YX,"Memphis, TN",192,37,3059.0
+MEM,ZW,"Memphis, TN",29,7,515.0
+MFE,AA,"Mission/McAllen/Edinburg, TX",114,24,1306.0
+MFE,C5,"Mission/McAllen/Edinburg, TX",32,2,391.0
+MFE,G4,"Mission/McAllen/Edinburg, TX",54,23,617.0
+MFE,MQ,"Mission/McAllen/Edinburg, TX",35,3,357.0
+MFE,UA,"Mission/McAllen/Edinburg, TX",77,4,817.0
+MFE,YV,"Mission/McAllen/Edinburg, TX",94,12,948.0
+MFR,G4,"Medford, OR",46,26,546.0
+MFR,OO,"Medford, OR",319,20,4062.0
+MFR,QX,"Medford, OR",229,16,2175.0
+MFR,UA,"Medford, OR",122,21,1605.0
+MGM,9E,"Montgomery, AL",123,32,2138.0
+MGM,MQ,"Montgomery, AL",6,2,88.0
+MGM,OH,"Montgomery, AL",25,8,422.0
+MGM,PT,"Montgomery, AL",62,10,1023.0
+MGM,YV,"Montgomery, AL",55,9,791.0
+MHK,MQ,"Manhattan/Ft. Riley, KS",91,19,1073.0
+MHK,OO,"Manhattan/Ft. Riley, KS",57,3,723.0
+MHT,AA,"Manchester, NH",58,16,863.0
+MHT,G7,"Manchester, NH",20,1,507.0
+MHT,MQ,"Manchester, NH",31,7,392.0
+MHT,NK,"Manchester, NH",93,24,1318.0
+MHT,OH,"Manchester, NH",110,20,1875.0
+MHT,OO,"Manchester, NH",31,8,606.0
+MHT,PT,"Manchester, NH",91,5,1359.0
+MHT,WN,"Manchester, NH",237,61,2540.0
+MHT,YX,"Manchester, NH",33,2,547.0
+MIA,AA,"Miami, FL",4421,1394,87416.0
+MIA,AS,"Miami, FL",30,3,759.0
+MIA,B6,"Miami, FL",206,66,3929.0
+MIA,DL,"Miami, FL",668,160,14418.0
+MIA,F9,"Miami, FL",223,57,4832.0
+MIA,MQ,"Miami, FL",1425,139,27212.0
+MIA,NK,"Miami, FL",709,130,13714.0
+MIA,UA,"Miami, FL",319,56,6784.0
+MIA,WN,"Miami, FL",552,178,9817.0
+MIA,YX,"Miami, FL",75,24,1836.0
+MKE,9E,"Milwaukee, WI",208,37,2954.0
+MKE,AA,"Milwaukee, WI",166,44,2217.0
+MKE,AS,"Milwaukee, WI",31,4,561.0
+MKE,B6,"Milwaukee, WI",61,10,670.0
+MKE,DL,"Milwaukee, WI",235,31,2877.0
+MKE,F9,"Milwaukee, WI",31,11,507.0
+MKE,MQ,"Milwaukee, WI",56,12,796.0
+MKE,NK,"Milwaukee, WI",61,2,710.0
+MKE,OH,"Milwaukee, WI",113,24,1765.0
+MKE,OO,"Milwaukee, WI",370,80,5493.0
+MKE,UA,"Milwaukee, WI",30,6,399.0
+MKE,WN,"Milwaukee, WI",580,137,5892.0
+MKE,YV,"Milwaukee, WI",31,9,414.0
+MKE,YX,"Milwaukee, WI",82,6,1158.0
+MKE,ZW,"Milwaukee, WI",109,24,1879.0
+MKG,OO,"Muskegon, MI",59,7,825.0
+MLB,DL,"Melbourne, FL",101,16,1577.0
+MLB,G4,"Melbourne, FL",18,13,223.0
+MLB,OH,"Melbourne, FL",76,11,1332.0
+MLI,9E,"Moline, IL",52,7,612.0
+MLI,G4,"Moline, IL",37,17,433.0
+MLI,MQ,"Moline, IL",123,17,1699.0
+MLI,OO,"Moline, IL",131,20,1721.0
+MLI,ZW,"Moline, IL",30,1,512.0
+MLU,9E,"Monroe, LA",82,16,1226.0
+MLU,MQ,"Monroe, LA",31,7,431.0
+MLU,OO,"Monroe, LA",62,3,871.0
+MOB,9E,"Mobile, AL",106,25,1720.0
+MOB,C5,"Mobile, AL",62,3,847.0
+MOB,DL,"Mobile, AL",31,3,494.0
+MOB,MQ,"Mobile, AL",28,2,302.0
+MOB,OH,"Mobile, AL",55,9,770.0
+MOB,OO,"Mobile, AL",83,13,1154.0
+MOB,PT,"Mobile, AL",30,4,417.0
+MOB,YV,"Mobile, AL",1,0,8.0
+MOT,G4,"Minot, ND",13,2,144.0
+MOT,OO,"Minot, ND",174,25,2563.0
+MQT,MQ,"Marquette, MI",27,7,285.0
+MQT,OO,"Marquette, MI",62,9,831.0
+MRY,G4,"Monterey, CA",9,6,170.0
+MRY,MQ,"Monterey, CA",62,10,781.0
+MRY,OO,"Monterey, CA",273,29,4107.0
+MRY,YV,"Monterey, CA",34,9,452.0
+MSN,9E,"Madison, WI",72,9,1003.0
+MSN,AA,"Madison, WI",114,27,1399.0
+MSN,DL,"Madison, WI",182,27,1948.0
+MSN,F9,"Madison, WI",18,3,229.0
+MSN,MQ,"Madison, WI",121,14,1667.0
+MSN,OH,"Madison, WI",5,2,57.0
+MSN,OO,"Madison, WI",165,31,2078.0
+MSN,PT,"Madison, WI",30,4,451.0
+MSN,UA,"Madison, WI",92,7,1155.0
+MSN,YV,"Madison, WI",31,6,379.0
+MSN,YX,"Madison, WI",86,8,1116.0
+MSN,ZW,"Madison, WI",62,5,889.0
+MSO,AA,"Missoula, MT",31,5,483.0
+MSO,DL,"Missoula, MT",51,13,682.0
+MSO,F9,"Missoula, MT",9,2,132.0
+MSO,G4,"Missoula, MT",37,10,627.0
+MSO,OO,"Missoula, MT",247,29,3731.0
+MSO,QX,"Missoula, MT",108,20,1195.0
+MSO,UA,"Missoula, MT",61,7,919.0
+MSP,9E,"Minneapolis, MN",607,76,11301.0
+MSP,AA,"Minneapolis, MN",342,103,5025.0
+MSP,AS,"Minneapolis, MN",114,25,2284.0
+MSP,B6,"Minneapolis, MN",91,28,1311.0
+MSP,DL,"Minneapolis, MN",5077,844,71308.0
+MSP,F9,"Minneapolis, MN",36,7,513.0
+MSP,G4,"Minneapolis, MN",37,10,472.0
+MSP,MQ,"Minneapolis, MN",86,16,1450.0
+MSP,NK,"Minneapolis, MN",93,11,1409.0
+MSP,OH,"Minneapolis, MN",58,27,962.0
+MSP,OO,"Minneapolis, MN",3040,508,47353.0
+MSP,QX,"Minneapolis, MN",22,3,417.0
+MSP,UA,"Minneapolis, MN",344,64,5620.0
+MSP,WN,"Minneapolis, MN",579,151,6729.0
+MSP,YV,"Minneapolis, MN",59,4,817.0
+MSP,YX,"Minneapolis, MN",102,21,1650.0
+MSY,AA,"New Orleans, LA",520,163,8126.0
+MSY,AS,"New Orleans, LA",31,6,582.0
+MSY,B6,"New Orleans, LA",146,46,2395.0
+MSY,DL,"New Orleans, LA",524,108,7060.0
+MSY,F9,"New Orleans, LA",89,18,1257.0
+MSY,G4,"New Orleans, LA",11,7,174.0
+MSY,MQ,"New Orleans, LA",96,18,1422.0
+MSY,NK,"New Orleans, LA",477,88,5515.0
+MSY,OH,"New Orleans, LA",46,5,655.0
+MSY,OO,"New Orleans, LA",10,3,149.0
+MSY,UA,"New Orleans, LA",394,70,5020.0
+MSY,WN,"New Orleans, LA",1553,582,15943.0
+MSY,YV,"New Orleans, LA",36,6,395.0
+MSY,YX,"New Orleans, LA",87,19,1460.0
+MTJ,AA,"Montrose/Delta, CO",30,2,416.0
+MTJ,MQ,"Montrose/Delta, CO",30,6,378.0
+MTJ,OO,"Montrose/Delta, CO",124,20,2877.0
+MTJ,WN,"Montrose/Delta, CO",31,5,339.0
+MTJ,YV,"Montrose/Delta, CO",26,2,345.0
+MVY,B6,"Martha's Vineyard, MA",125,42,1800.0
+MVY,YX,"Martha's Vineyard, MA",158,40,2377.0
+MYR,9E,"Myrtle Beach, SC",85,13,1416.0
+MYR,AA,"Myrtle Beach, SC",159,45,2301.0
+MYR,DL,"Myrtle Beach, SC",183,28,2406.0
+MYR,F9,"Myrtle Beach, SC",31,11,484.0
+MYR,G4,"Myrtle Beach, SC",243,99,2958.0
+MYR,NK,"Myrtle Beach, SC",743,123,8444.0
+MYR,OH,"Myrtle Beach, SC",179,34,3284.0
+MYR,OO,"Myrtle Beach, SC",31,8,535.0
+MYR,UA,"Myrtle Beach, SC",73,18,953.0
+MYR,WN,"Myrtle Beach, SC",273,100,2502.0
+MYR,YV,"Myrtle Beach, SC",14,1,181.0
+MYR,YX,"Myrtle Beach, SC",9,1,170.0
+OAJ,9E,"Jacksonville/Camp Lejeune, NC",52,15,810.0
+OAJ,DL,"Jacksonville/Camp Lejeune, NC",30,1,538.0
+OAJ,OH,"Jacksonville/Camp Lejeune, NC",60,7,1107.0
+OAJ,PT,"Jacksonville/Camp Lejeune, NC",83,18,1660.0
+OAK,AS,"Oakland, CA",56,3,795.0
+OAK,DL,"Oakland, CA",63,8,729.0
+OAK,F9,"Oakland, CA",49,3,713.0
+OAK,G4,"Oakland, CA",62,15,759.0
+OAK,HA,"Oakland, CA",122,9,1425.0
+OAK,NK,"Oakland, CA",275,51,3400.0
+OAK,OO,"Oakland, CA",189,15,2488.0
+OAK,QX,"Oakland, CA",98,5,1157.0
+OAK,WN,"Oakland, CA",3577,1078,43412.0
+OGG,AA,"Kahului, HI",185,17,2358.0
+OGG,AS,"Kahului, HI",242,45,3492.0
+OGG,DL,"Kahului, HI",88,14,1174.0
+OGG,HA,"Kahului, HI",1257,321,12129.0
+OGG,UA,"Kahului, HI",345,47,4890.0
+OGG,WN,"Kahului, HI",646,156,6886.0
+OKC,AA,"Oklahoma City, OK",154,25,2219.0
+OKC,AS,"Oklahoma City, OK",31,4,437.0
+OKC,C5,"Oklahoma City, OK",61,6,961.0
+OKC,DL,"Oklahoma City, OK",144,26,1537.0
+OKC,F9,"Oklahoma City, OK",22,6,309.0
+OKC,G4,"Oklahoma City, OK",31,11,338.0
+OKC,MQ,"Oklahoma City, OK",118,21,1575.0
+OKC,OH,"Oklahoma City, OK",2,0,25.0
+OKC,OO,"Oklahoma City, OK",575,107,8709.0
+OKC,UA,"Oklahoma City, OK",17,2,230.0
+OKC,WN,"Oklahoma City, OK",568,161,5438.0
+OKC,YV,"Oklahoma City, OK",69,8,835.0
+OKC,YX,"Oklahoma City, OK",82,10,1211.0
+OMA,9E,"Omaha, NE",28,7,458.0
+OMA,AA,"Omaha, NE",179,38,2382.0
+OMA,AS,"Omaha, NE",31,3,587.0
+OMA,DL,"Omaha, NE",141,23,1590.0
+OMA,F9,"Omaha, NE",30,2,380.0
+OMA,G4,"Omaha, NE",57,10,644.0
+OMA,G7,"Omaha, NE",30,6,429.0
+OMA,MQ,"Omaha, NE",101,22,1389.0
+OMA,OO,"Omaha, NE",374,42,5590.0
+OMA,UA,"Omaha, NE",163,36,2498.0
+OMA,WN,"Omaha, NE",615,205,5651.0
+OMA,YX,"Omaha, NE",114,8,1673.0
+OMA,ZW,"Omaha, NE",9,0,202.0
+OME,AS,"Nome, AK",62,9,698.0
+ONT,AA,"Ontario, CA",212,53,3170.0
+ONT,AS,"Ontario, CA",89,10,1715.0
+ONT,B6,"Ontario, CA",30,7,395.0
+ONT,DL,"Ontario, CA",127,19,1758.0
+ONT,F9,"Ontario, CA",156,43,2745.0
+ONT,HA,"Ontario, CA",31,2,321.0
+ONT,OO,"Ontario, CA",290,22,4650.0
+ONT,QX,"Ontario, CA",27,2,369.0
+ONT,UA,"Ontario, CA",88,8,1564.0
+ONT,WN,"Ontario, CA",938,245,10058.0
+ONT,YV,"Ontario, CA",55,5,1194.0
+ORD,9E,"Chicago, IL",83,17,1892.0
+ORD,AA,"Chicago, IL",4554,1681,79029.0
+ORD,AS,"Chicago, IL",286,49,6137.0
+ORD,B6,"Chicago, IL",89,22,1634.0
+ORD,DL,"Chicago, IL",845,182,14705.0
+ORD,F9,"Chicago, IL",30,5,621.0
+ORD,G7,"Chicago, IL",370,51,8758.0
+ORD,MQ,"Chicago, IL",3708,568,76830.0
+ORD,NK,"Chicago, IL",647,137,10777.0
+ORD,OO,"Chicago, IL",4161,723,93833.0
+ORD,PT,"Chicago, IL",223,34,5252.0
+ORD,QX,"Chicago, IL",31,7,605.0
+ORD,UA,"Chicago, IL",6358,1517,137932.0
+ORD,WN,"Chicago, IL",777,319,13338.0
+ORD,YX,"Chicago, IL",1313,215,29376.0
+ORD,ZW,"Chicago, IL",1883,218,41095.0
+ORF,9E,"Norfolk, VA",262,43,4360.0
+ORF,AA,"Norfolk, VA",204,46,3173.0
+ORF,C5,"Norfolk, VA",31,6,470.0
+ORF,DL,"Norfolk, VA",229,44,3104.0
+ORF,F9,"Norfolk, VA",59,13,812.0
+ORF,G4,"Norfolk, VA",56,27,750.0
+ORF,OH,"Norfolk, VA",306,62,5462.0
+ORF,OO,"Norfolk, VA",79,18,1325.0
+ORF,PT,"Norfolk, VA",30,1,440.0
+ORF,UA,"Norfolk, VA",161,49,2789.0
+ORF,WN,"Norfolk, VA",256,81,2553.0
+ORF,YV,"Norfolk, VA",14,7,167.0
+ORF,YX,"Norfolk, VA",367,69,6822.0
+ORH,9E,"Worcester, MA",23,5,583.0
+ORH,B6,"Worcester, MA",87,22,1248.0
+ORH,YX,"Worcester, MA",29,4,505.0
+OTH,OO,"North Bend/Coos Bay, OR",40,4,415.0
+OTZ,AS,"Kotzebue, AK",60,6,505.0
+OWB,G4,"Owensboro, KY",8,5,53.0
+PAE,AS,"Everett, WA",36,4,536.0
+PAE,QX,"Everett, WA",381,49,4545.0
+PAH,OO,"Paducah, KY",72,9,779.0
+PBG,G4,"Plattsburgh, NY",39,12,424.0
+PBI,AA,"West Palm Beach/Palm Beach, FL",332,79,4235.0
+PBI,B6,"West Palm Beach/Palm Beach, FL",433,114,5711.0
+PBI,DL,"West Palm Beach/Palm Beach, FL",535,106,7524.0
+PBI,F9,"West Palm Beach/Palm Beach, FL",18,8,288.0
+PBI,G4,"West Palm Beach/Palm Beach, FL",27,13,422.0
+PBI,UA,"West Palm Beach/Palm Beach, FL",117,25,1779.0
+PBI,WN,"West Palm Beach/Palm Beach, FL",108,27,1062.0
+PBI,YX,"West Palm Beach/Palm Beach, FL",26,4,368.0
+PDX,AA,"Portland, OR",285,62,3549.0
+PDX,AS,"Portland, OR",1120,114,17971.0
+PDX,B6,"Portland, OR",61,28,869.0
+PDX,DL,"Portland, OR",719,85,8969.0
+PDX,F9,"Portland, OR",51,9,809.0
+PDX,G4,"Portland, OR",27,15,321.0
+PDX,HA,"Portland, OR",62,14,832.0
+PDX,NK,"Portland, OR",62,10,850.0
+PDX,OO,"Portland, OR",619,78,8309.0
+PDX,QX,"Portland, OR",844,84,9110.0
+PDX,UA,"Portland, OR",628,84,7645.0
+PDX,WN,"Portland, OR",777,218,7213.0
+PGD,G4,"Punta Gorda, FL",540,163,6707.0
+PGV,PT,"Greenville, NC",62,6,1181.0
+PHF,OH,"Newport News/Williamsburg, VA",59,3,1009.0
+PHF,PT,"Newport News/Williamsburg, VA",92,22,1588.0
+PHL,9E,"Philadelphia, PA",23,12,489.0
+PHL,AA,"Philadelphia, PA",3025,706,69387.0
+PHL,AS,"Philadelphia, PA",62,7,1263.0
+PHL,B6,"Philadelphia, PA",108,14,1854.0
+PHL,DL,"Philadelphia, PA",400,49,6590.0
+PHL,F9,"Philadelphia, PA",819,207,16398.0
+PHL,NK,"Philadelphia, PA",548,86,10144.0
+PHL,OH,"Philadelphia, PA",1385,278,35447.0
+PHL,OO,"Philadelphia, PA",29,3,476.0
+PHL,PT,"Philadelphia, PA",1369,119,37751.0
+PHL,UA,"Philadelphia, PA",294,39,5285.0
+PHL,WN,"Philadelphia, PA",378,94,5095.0
+PHL,YX,"Philadelphia, PA",667,83,16373.0
+PHX,AA,"Phoenix, AZ",3760,883,62200.0
+PHX,AS,"Phoenix, AZ",310,55,5637.0
+PHX,B6,"Phoenix, AZ",121,70,1549.0
+PHX,DL,"Phoenix, AZ",717,103,9353.0
+PHX,F9,"Phoenix, AZ",339,49,5209.0
+PHX,G4,"Phoenix, AZ",26,10,299.0
+PHX,HA,"Phoenix, AZ",31,4,476.0
+PHX,NK,"Phoenix, AZ",54,14,669.0
+PHX,OO,"Phoenix, AZ",1705,236,31692.0
+PHX,QX,"Phoenix, AZ",70,34,1163.0
+PHX,UA,"Phoenix, AZ",675,107,10774.0
+PHX,WN,"Phoenix, AZ",4924,2016,52124.0
+PHX,YV,"Phoenix, AZ",840,221,15124.0
+PIA,G4,"Peoria, IL",115,25,1233.0
+PIA,MQ,"Peoria, IL",61,9,730.0
+PIA,OH,"Peoria, IL",61,19,1009.0
+PIA,YV,"Peoria, IL",59,22,801.0
+PIA,ZW,"Peoria, IL",57,6,896.0
+PIB,OO,"Hattiesburg/Laurel, MS",63,8,800.0
+PIE,G4,"St. Petersburg, FL",823,271,11822.0
+PIH,OO,"Pocatello, ID",31,2,402.0
+PIT,9E,"Pittsburgh, PA",222,36,4250.0
+PIT,AA,"Pittsburgh, PA",427,104,6195.0
+PIT,AS,"Pittsburgh, PA",62,11,969.0
+PIT,B6,"Pittsburgh, PA",114,20,1535.0
+PIT,DL,"Pittsburgh, PA",160,41,2544.0
+PIT,F9,"Pittsburgh, PA",13,2,230.0
+PIT,G4,"Pittsburgh, PA",165,76,2063.0
+PIT,G7,"Pittsburgh, PA",5,0,77.0
+PIT,MQ,"Pittsburgh, PA",5,1,70.0
+PIT,NK,"Pittsburgh, PA",185,20,2595.0
+PIT,OH,"Pittsburgh, PA",82,21,1435.0
+PIT,OO,"Pittsburgh, PA",180,28,3054.0
+PIT,UA,"Pittsburgh, PA",220,24,3234.0
+PIT,WN,"Pittsburgh, PA",747,202,9736.0
+PIT,YV,"Pittsburgh, PA",45,5,719.0
+PIT,YX,"Pittsburgh, PA",784,100,12696.0
+PIT,ZW,"Pittsburgh, PA",36,2,668.0
+PLN,OO,"Pellston, MI",93,7,1095.0
+PNS,AA,"Pensacola, FL",132,59,1747.0
+PNS,C5,"Pensacola, FL",53,10,815.0
+PNS,DL,"Pensacola, FL",230,34,3228.0
+PNS,F9,"Pensacola, FL",17,2,248.0
+PNS,MQ,"Pensacola, FL",124,22,1728.0
+PNS,OH,"Pensacola, FL",214,54,3195.0
+PNS,OO,"Pensacola, FL",35,5,537.0
+PNS,UA,"Pensacola, FL",23,1,267.0
+PNS,WN,"Pensacola, FL",204,47,1901.0
+PNS,YV,"Pensacola, FL",16,1,173.0
+PNS,YX,"Pensacola, FL",69,12,1075.0
+PPG,HA,"Pago Pago, TT",8,4,155.0
+PQI,G7,"Presque Isle/Houlton, ME",49,9,875.0
+PRC,OO,"Prescott, AZ",62,11,1158.0
+PSC,DL,"Pasco/Kennewick/Richland, WA",20,1,251.0
+PSC,G4,"Pasco/Kennewick/Richland, WA",39,17,480.0
+PSC,OO,"Pasco/Kennewick/Richland, WA",288,22,4042.0
+PSC,QX,"Pasco/Kennewick/Richland, WA",171,17,2030.0
+PSE,B6,"Ponce, PR",60,22,779.0
+PSE,NK,"Ponce, PR",31,4,458.0
+PSG,AS,"Petersburg, AK",61,4,876.0
+PSM,G4,"Portsmouth, NH",46,16,654.0
+PSP,AA,"Palm Springs, CA",61,14,1077.0
+PSP,AS,"Palm Springs, CA",26,2,351.0
+PSP,OO,"Palm Springs, CA",476,71,7458.0
+PSP,QX,"Palm Springs, CA",9,4,135.0
+PSP,UA,"Palm Springs, CA",25,4,363.0
+PSP,WN,"Palm Springs, CA",224,45,2795.0
+PSP,YV,"Palm Springs, CA",33,6,494.0
+PUB,OO,"Pueblo, CO",40,9,536.0
+PUW,QX,"Pullman, WA",115,9,858.0
+PVD,9E,"Providence, RI",119,16,1945.0
+PVD,AA,"Providence, RI",151,46,2331.0
+PVD,B6,"Providence, RI",62,19,814.0
+PVD,DL,"Providence, RI",108,29,1684.0
+PVD,F9,"Providence, RI",48,13,819.0
+PVD,G4,"Providence, RI",31,21,427.0
+PVD,G7,"Providence, RI",53,20,1071.0
+PVD,MQ,"Providence, RI",5,0,124.0
+PVD,OH,"Providence, RI",254,35,3828.0
+PVD,OO,"Providence, RI",50,8,735.0
+PVD,PT,"Providence, RI",6,0,83.0
+PVD,WN,"Providence, RI",401,97,4100.0
+PVD,YX,"Providence, RI",59,6,1374.0
+PVD,ZW,"Providence, RI",92,4,1635.0
+PVU,G4,"Provo, UT",86,15,1079.0
+PWM,9E,"Portland, ME",146,32,1970.0
+PWM,AA,"Portland, ME",140,29,1860.0
+PWM,B6,"Portland, ME",77,24,865.0
+PWM,C5,"Portland, ME",28,10,363.0
+PWM,DL,"Portland, ME",154,36,1927.0
+PWM,F9,"Portland, ME",25,7,363.0
+PWM,MQ,"Portland, ME",29,9,423.0
+PWM,OH,"Portland, ME",82,14,1304.0
+PWM,UA,"Portland, ME",122,35,1851.0
+PWM,WN,"Portland, ME",158,69,1544.0
+PWM,YX,"Portland, ME",225,27,3500.0
+PWM,ZW,"Portland, ME",31,1,473.0
+RAP,AA,"Rapid City, SD",36,19,405.0
+RAP,G4,"Rapid City, SD",23,6,267.0
+RAP,MQ,"Rapid City, SD",61,13,846.0
+RAP,OO,"Rapid City, SD",235,30,3976.0
+RAP,UA,"Rapid City, SD",92,15,1439.0
+RAP,YV,"Rapid City, SD",115,20,1647.0
+RAP,YX,"Rapid City, SD",10,3,156.0
+RDD,OO,"Redding, CA",123,6,1522.0
+RDD,QX,"Redding, CA",31,2,150.0
+RDM,OO,"Bend/Redmond, OR",382,42,5626.0
+RDM,QX,"Bend/Redmond, OR",250,40,2941.0
+RDM,UA,"Bend/Redmond, OR",90,16,1122.0
+RDU,9E,"Raleigh/Durham, NC",448,88,9562.0
+RDU,AA,"Raleigh/Durham, NC",799,260,14122.0
+RDU,AS,"Raleigh/Durham, NC",61,16,1125.0
+RDU,B6,"Raleigh/Durham, NC",230,76,4162.0
+RDU,DL,"Raleigh/Durham, NC",939,220,14981.0
+RDU,F9,"Raleigh/Durham, NC",391,107,6698.0
+RDU,G4,"Raleigh/Durham, NC",9,8,146.0
+RDU,G7,"Raleigh/Durham, NC",5,0,108.0
+RDU,MQ,"Raleigh/Durham, NC",79,8,1368.0
+RDU,OH,"Raleigh/Durham, NC",92,29,1890.0
+RDU,OO,"Raleigh/Durham, NC",27,5,547.0
+RDU,UA,"Raleigh/Durham, NC",276,46,5120.0
+RDU,WN,"Raleigh/Durham, NC",517,153,5119.0
+RDU,YV,"Raleigh/Durham, NC",75,14,1246.0
+RDU,YX,"Raleigh/Durham, NC",550,95,11197.0
+RDU,ZW,"Raleigh/Durham, NC",5,0,81.0
+RFD,G4,"Rockford, IL",57,24,617.0
+RHI,OO,"Rhinelander, WI",61,8,571.0
+RIC,9E,"Richmond, VA",287,47,4864.0
+RIC,AA,"Richmond, VA",278,67,4451.0
+RIC,B6,"Richmond, VA",167,31,2170.0
+RIC,C5,"Richmond, VA",63,7,908.0
+RIC,DL,"Richmond, VA",177,43,3002.0
+RIC,G4,"Richmond, VA",18,10,269.0
+RIC,G7,"Richmond, VA",245,43,4614.0
+RIC,MQ,"Richmond, VA",28,3,352.0
+RIC,NK,"Richmond, VA",62,10,797.0
+RIC,OH,"Richmond, VA",60,8,1287.0
+RIC,OO,"Richmond, VA",68,13,1030.0
+RIC,PT,"Richmond, VA",151,27,2599.0
+RIC,UA,"Richmond, VA",61,13,1085.0
+RIC,WN,"Richmond, VA",119,32,1450.0
+RIC,YV,"Richmond, VA",31,3,520.0
+RIC,YX,"Richmond, VA",173,31,3073.0
+RIW,OO,"Riverton/Lander, WY",30,0,268.0
+RKS,OO,"Rock Springs, WY",31,3,301.0
+RNO,AA,"Reno, NV",177,22,2381.0
+RNO,AS,"Reno, NV",61,7,1056.0
+RNO,B6,"Reno, NV",48,21,720.0
+RNO,DL,"Reno, NV",30,4,395.0
+RNO,F9,"Reno, NV",14,2,188.0
+RNO,G4,"Reno, NV",18,7,332.0
+RNO,MQ,"Reno, NV",31,0,383.0
+RNO,OO,"Reno, NV",341,45,5772.0
+RNO,QX,"Reno, NV",83,13,1023.0
+RNO,UA,"Reno, NV",222,43,3142.0
+RNO,WN,"Reno, NV",671,170,8026.0
+RNO,YV,"Reno, NV",10,2,132.0
+ROA,9E,"Roanoke, VA",86,15,1770.0
+ROA,C5,"Roanoke, VA",29,5,501.0
+ROA,DL,"Roanoke, VA",31,8,539.0
+ROA,G4,"Roanoke, VA",33,13,412.0
+ROA,G7,"Roanoke, VA",31,3,471.0
+ROA,PT,"Roanoke, VA",204,32,4113.0
+ROA,YX,"Roanoke, VA",31,4,695.0
+ROA,ZW,"Roanoke, VA",52,7,915.0
+ROC,9E,"Rochester, NY",230,28,2961.0
+ROC,AA,"Rochester, NY",63,18,729.0
+ROC,B6,"Rochester, NY",63,12,675.0
+ROC,C5,"Rochester, NY",2,0,31.0
+ROC,DL,"Rochester, NY",88,19,988.0
+ROC,F9,"Rochester, NY",26,12,410.0
+ROC,G4,"Rochester, NY",9,3,91.0
+ROC,G7,"Rochester, NY",24,10,353.0
+ROC,MQ,"Rochester, NY",120,21,1589.0
+ROC,OH,"Rochester, NY",26,3,322.0
+ROC,OO,"Rochester, NY",56,3,789.0
+ROC,PT,"Rochester, NY",170,13,2620.0
+ROC,UA,"Rochester, NY",75,19,1178.0
+ROC,WN,"Rochester, NY",172,26,1584.0
+ROC,YX,"Rochester, NY",97,11,1359.0
+ROC,ZW,"Rochester, NY",93,17,1392.0
+ROW,OO,"Roswell, NM",121,22,1706.0
+RST,MQ,"Rochester, MN",62,14,843.0
+RST,OO,"Rochester, MN",93,11,1014.0
+RSW,AA,"Fort Myers, FL",399,105,5615.0
+RSW,AS,"Fort Myers, FL",10,1,149.0
+RSW,B6,"Fort Myers, FL",277,77,3934.0
+RSW,DL,"Fort Myers, FL",548,79,7382.0
+RSW,F9,"Fort Myers, FL",100,29,1741.0
+RSW,NK,"Fort Myers, FL",93,7,1096.0
+RSW,UA,"Fort Myers, FL",230,56,3274.0
+RSW,WN,"Fort Myers, FL",485,129,5442.0
+RSW,YV,"Fort Myers, FL",5,5,74.0
+SAF,C5,"Santa Fe, NM",59,26,1261.0
+SAF,OO,"Santa Fe, NM",183,15,3026.0
+SAN,AA,"San Diego, CA",662,122,14650.0
+SAN,AS,"San Diego, CA",711,117,16267.0
+SAN,B6,"San Diego, CA",166,66,3321.0
+SAN,DL,"San Diego, CA",761,103,15742.0
+SAN,F9,"San Diego, CA",162,31,3550.0
+SAN,G4,"San Diego, CA",97,46,2162.0
+SAN,HA,"San Diego, CA",61,7,1268.0
+SAN,NK,"San Diego, CA",216,72,3738.0
+SAN,OO,"San Diego, CA",1011,202,21330.0
+SAN,QX,"San Diego, CA",74,14,1532.0
+SAN,UA,"San Diego, CA",868,110,17393.0
+SAN,WN,"San Diego, CA",3358,884,54135.0
+SAT,AA,"San Antonio, TX",490,98,6972.0
+SAT,AS,"San Antonio, TX",31,11,431.0
+SAT,B6,"San Antonio, TX",61,16,848.0
+SAT,DL,"San Antonio, TX",429,52,5765.0
+SAT,F9,"San Antonio, TX",89,29,1216.0
+SAT,G4,"San Antonio, TX",9,4,128.0
+SAT,MQ,"San Antonio, TX",31,3,425.0
+SAT,OO,"San Antonio, TX",102,8,1399.0
+SAT,UA,"San Antonio, TX",462,53,5925.0
+SAT,WN,"San Antonio, TX",1267,271,12295.0
+SAT,YV,"San Antonio, TX",49,7,630.0
+SAT,YX,"San Antonio, TX",15,0,221.0
+SAV,9E,"Savannah, GA",167,36,2715.0
+SAV,AA,"Savannah, GA",135,47,1981.0
+SAV,B6,"Savannah, GA",141,58,1952.0
+SAV,C5,"Savannah, GA",30,4,504.0
+SAV,DL,"Savannah, GA",259,72,3886.0
+SAV,F9,"Savannah, GA",9,3,149.0
+SAV,G4,"Savannah, GA",151,69,2008.0
+SAV,MQ,"Savannah, GA",83,15,1127.0
+SAV,OH,"Savannah, GA",138,19,2561.0
+SAV,OO,"Savannah, GA",48,5,828.0
+SAV,PT,"Savannah, GA",56,7,1051.0
+SAV,UA,"Savannah, GA",52,6,709.0
+SAV,WN,"Savannah, GA",196,53,2013.0
+SAV,YV,"Savannah, GA",31,1,422.0
+SAV,YX,"Savannah, GA",164,29,2653.0
+SAV,ZW,"Savannah, GA",25,4,452.0
+SBA,AA,"Santa Barbara, CA",120,18,1628.0
+SBA,OO,"Santa Barbara, CA",170,22,2862.0
+SBA,QX,"Santa Barbara, CA",93,1,1049.0
+SBA,UA,"Santa Barbara, CA",145,28,2129.0
+SBA,WN,"Santa Barbara, CA",170,54,1916.0
+SBA,YV,"Santa Barbara, CA",29,5,454.0
+SBN,G4,"South Bend, IN",54,18,578.0
+SBN,OH,"South Bend, IN",62,5,973.0
+SBN,OO,"South Bend, IN",329,54,4886.0
+SBP,MQ,"San Luis Obispo, CA",61,14,751.0
+SBP,OO,"San Luis Obispo, CA",425,58,6364.0
+SBY,PT,"Salisbury, MD",88,4,1358.0
+SCC,AS,"Deadhorse, AK",15,1,167.0
+SCC,QX,"Deadhorse, AK",17,2,164.0
+SCE,G7,"State College, PA",51,5,752.0
+SCE,OO,"State College, PA",31,6,331.0
+SCE,PT,"State College, PA",58,0,651.0
+SCE,ZW,"State College, PA",60,14,818.0
+SCK,G4,"Stockton, CA",47,29,584.0
+SDF,AA,"Louisville, KY",75,29,1174.0
+SDF,C5,"Louisville, KY",29,6,530.0
+SDF,DL,"Louisville, KY",205,21,2906.0
+SDF,F9,"Louisville, KY",9,1,125.0
+SDF,G4,"Louisville, KY",106,44,1370.0
+SDF,G7,"Louisville, KY",5,0,70.0
+SDF,MQ,"Louisville, KY",137,26,1949.0
+SDF,NK,"Louisville, KY",79,9,930.0
+SDF,OH,"Louisville, KY",146,34,2338.0
+SDF,OO,"Louisville, KY",193,25,3056.0
+SDF,UA,"Louisville, KY",27,5,491.0
+SDF,WN,"Louisville, KY",346,117,3656.0
+SDF,YV,"Louisville, KY",166,34,2337.0
+SDF,YX,"Louisville, KY",398,59,6253.0
+SDF,ZW,"Louisville, KY",60,7,1116.0
+SEA,AA,"Seattle, WA",478,114,8941.0
+SEA,AS,"Seattle, WA",6500,1062,140117.0
+SEA,B6,"Seattle, WA",118,86,1926.0
+SEA,DL,"Seattle, WA",2686,475,47111.0
+SEA,F9,"Seattle, WA",39,10,764.0
+SEA,HA,"Seattle, WA",62,5,929.0
+SEA,NK,"Seattle, WA",62,11,970.0
+SEA,OO,"Seattle, WA",1857,196,33498.0
+SEA,QX,"Seattle, WA",2726,300,37547.0
+SEA,UA,"Seattle, WA",756,105,13111.0
+SEA,WN,"Seattle, WA",914,200,14485.0
+SFB,G4,"Sanford, FL",901,252,13025.0
+SFO,AA,"San Francisco, CA",832,172,13875.0
+SFO,AS,"San Francisco, CA",1033,199,20753.0
+SFO,B6,"San Francisco, CA",459,73,7547.0
+SFO,DL,"San Francisco, CA",921,141,14590.0
+SFO,F9,"San Francisco, CA",172,34,2909.0
+SFO,HA,"San Francisco, CA",93,8,1434.0
+SFO,OO,"San Francisco, CA",2787,349,49258.0
+SFO,QX,"San Francisco, CA",301,73,4689.0
+SFO,UA,"San Francisco, CA",4320,972,86480.0
+SFO,WN,"San Francisco, CA",743,202,8400.0
+SGF,9E,"Springfield, MO",8,0,146.0
+SGF,C5,"Springfield, MO",116,25,2048.0
+SGF,DL,"Springfield, MO",39,5,460.0
+SGF,G4,"Springfield, MO",109,39,1219.0
+SGF,MQ,"Springfield, MO",264,45,3555.0
+SGF,OH,"Springfield, MO",51,18,749.0
+SGF,OO,"Springfield, MO",102,29,1634.0
+SGF,ZW,"Springfield, MO",30,5,470.0
+SGU,OO,"St. George, UT",281,36,4851.0
+SHD,OO,"Staunton, VA",62,9,669.0
+SHR,OO,"Sheridan, WY",53,2,595.0
+SHV,9E,"Shreveport, LA",95,14,1393.0
+SHV,C5,"Shreveport, LA",93,17,1241.0
+SHV,G4,"Shreveport, LA",36,22,379.0
+SHV,MQ,"Shreveport, LA",117,16,1412.0
+SHV,OH,"Shreveport, LA",61,20,810.0
+SHV,OO,"Shreveport, LA",53,13,656.0
+SIT,AS,"Sitka, AK",146,24,1772.0
+SIT,OO,"Sitka, AK",30,7,318.0
+SJC,AA,"San Jose, CA",123,19,2108.0
+SJC,AS,"San Jose, CA",288,15,4811.0
+SJC,B6,"San Jose, CA",31,12,450.0
+SJC,DL,"San Jose, CA",175,20,2436.0
+SJC,HA,"San Jose, CA",62,1,902.0
+SJC,MQ,"San Jose, CA",31,6,402.0
+SJC,OO,"San Jose, CA",844,79,12864.0
+SJC,QX,"San Jose, CA",66,8,966.0
+SJC,UA,"San Jose, CA",147,28,1861.0
+SJC,WN,"San Jose, CA",3215,933,38914.0
+SJT,MQ,"San Angelo, TX",61,10,584.0
+SJT,OO,"San Angelo, TX",62,5,868.0
+SJU,AA,"San Juan, PR",412,98,6813.0
+SJU,B6,"San Juan, PR",765,237,11667.0
+SJU,DL,"San Juan, PR",132,10,1834.0
+SJU,F9,"San Juan, PR",303,82,5010.0
+SJU,NK,"San Juan, PR",416,75,5652.0
+SJU,UA,"San Juan, PR",220,34,3153.0
+SJU,WN,"San Juan, PR",370,82,5609.0
+SLC,AA,"Salt Lake City, UT",268,77,4400.0
+SLC,AS,"Salt Lake City, UT",113,33,2226.0
+SLC,B6,"Salt Lake City, UT",206,82,3279.0
+SLC,DL,"Salt Lake City, UT",4249,667,72476.0
+SLC,F9,"Salt Lake City, UT",89,17,1639.0
+SLC,NK,"Salt Lake City, UT",122,32,1877.0
+SLC,OO,"Salt Lake City, UT",3577,385,64843.0
+SLC,UA,"Salt Lake City, UT",117,29,1911.0
+SLC,WN,"Salt Lake City, UT",918,298,12384.0
+SLC,YV,"Salt Lake City, UT",48,13,902.0
+SLN,OO,"Salina, KS",73,15,913.0
+SMF,AA,"Sacramento, CA",210,61,2695.0
+SMF,AS,"Sacramento, CA",166,13,2701.0
+SMF,B6,"Sacramento, CA",61,20,723.0
+SMF,DL,"Sacramento, CA",361,44,4917.0
+SMF,F9,"Sacramento, CA",39,13,562.0
+SMF,HA,"Sacramento, CA",62,11,791.0
+SMF,NK,"Sacramento, CA",92,38,1378.0
+SMF,OO,"Sacramento, CA",668,88,10563.0
+SMF,QX,"Sacramento, CA",73,11,968.0
+SMF,UA,"Sacramento, CA",323,52,4147.0
+SMF,WN,"Sacramento, CA",2836,740,30019.0
+SMF,YV,"Sacramento, CA",29,7,402.0
+SMX,G4,"Santa Maria, CA",10,6,87.0
+SNA,AA,"Santa Ana, CA",527,114,8975.0
+SNA,AS,"Santa Ana, CA",287,30,4540.0
+SNA,DL,"Santa Ana, CA",422,71,6376.0
+SNA,F9,"Santa Ana, CA",91,25,1435.0
+SNA,G4,"Santa Ana, CA",107,22,1525.0
+SNA,NK,"Santa Ana, CA",152,39,1797.0
+SNA,OO,"Santa Ana, CA",285,23,4925.0
+SNA,QX,"Santa Ana, CA",62,10,777.0
+SNA,UA,"Santa Ana, CA",576,70,9018.0
+SNA,WN,"Santa Ana, CA",1475,549,19202.0
+SPI,G4,"Springfield, IL",18,7,168.0
+SPI,MQ,"Springfield, IL",61,8,677.0
+SPI,OO,"Springfield, IL",29,3,410.0
+SPN,UA,"Saipan, TT",36,0,397.0
+SPS,MQ,"Wichita Falls, TX",84,11,1178.0
+SRQ,AA,"Sarasota/Bradenton, FL",149,29,2034.0
+SRQ,B6,"Sarasota/Bradenton, FL",36,22,501.0
+SRQ,DL,"Sarasota/Bradenton, FL",206,44,3062.0
+SRQ,F9,"Sarasota/Bradenton, FL",8,0,115.0
+SRQ,G4,"Sarasota/Bradenton, FL",223,74,3059.0
+SRQ,MQ,"Sarasota/Bradenton, FL",4,2,82.0
+SRQ,OH,"Sarasota/Bradenton, FL",52,12,850.0
+SRQ,UA,"Sarasota/Bradenton, FL",29,1,486.0
+SRQ,WN,"Sarasota/Bradenton, FL",281,80,3183.0
+STL,9E,"St. Louis, MO",120,15,1645.0
+STL,AA,"St. Louis, MO",553,156,7719.0
+STL,AS,"St. Louis, MO",60,10,1044.0
+STL,C5,"St. Louis, MO",13,2,224.0
+STL,DL,"St. Louis, MO",350,56,4383.0
+STL,F9,"St. Louis, MO",105,34,1511.0
+STL,G7,"St. Louis, MO",236,26,4230.0
+STL,MQ,"St. Louis, MO",148,33,1889.0
+STL,NK,"St. Louis, MO",60,18,690.0
+STL,OH,"St. Louis, MO",183,37,2771.0
+STL,OO,"St. Louis, MO",321,61,4524.0
+STL,UA,"St. Louis, MO",22,5,271.0
+STL,WN,"St. Louis, MO",3080,1095,32921.0
+STL,YV,"St. Louis, MO",10,1,116.0
+STL,YX,"St. Louis, MO",115,19,1649.0
+STS,MQ,"Santa Rosa, CA",62,9,882.0
+STS,OO,"Santa Rosa, CA",239,22,3453.0
+STS,QX,"Santa Rosa, CA",92,12,1204.0
+STS,YV,"Santa Rosa, CA",30,10,437.0
+STT,AA,"Charlotte Amalie, VI",181,32,2942.0
+STT,B6,"Charlotte Amalie, VI",78,17,1045.0
+STT,DL,"Charlotte Amalie, VI",75,21,1156.0
+STT,F9,"Charlotte Amalie, VI",4,2,78.0
+STT,NK,"Charlotte Amalie, VI",58,14,813.0
+STT,UA,"Charlotte Amalie, VI",97,10,1460.0
+STX,AA,"Christiansted, VI",67,15,919.0
+STX,DL,"Christiansted, VI",5,2,55.0
+STX,NK,"Christiansted, VI",31,3,355.0
+SUN,OO,"Sun Valley/Hailey/Ketchum, ID",193,13,2929.0
+SUN,QX,"Sun Valley/Hailey/Ketchum, ID",31,1,265.0
+SUX,OO,"Sioux City, IA",56,13,739.0
+SWF,F9,"Newburgh/Poughkeepsie, NY",47,9,660.0
+SWF,G4,"Newburgh/Poughkeepsie, NY",54,12,694.0
+SWO,MQ,"Stillwater, OK",62,5,577.0
+SYR,9E,"Syracuse, NY",209,26,3231.0
+SYR,AA,"Syracuse, NY",131,38,1598.0
+SYR,B6,"Syracuse, NY",61,7,692.0
+SYR,C5,"Syracuse, NY",1,1,14.0
+SYR,DL,"Syracuse, NY",89,27,985.0
+SYR,F9,"Syracuse, NY",43,8,574.0
+SYR,G4,"Syracuse, NY",59,21,777.0
+SYR,G7,"Syracuse, NY",52,7,908.0
+SYR,OH,"Syracuse, NY",68,12,1003.0
+SYR,OO,"Syracuse, NY",63,10,895.0
+SYR,PT,"Syracuse, NY",80,13,1093.0
+SYR,UA,"Syracuse, NY",113,17,1638.0
+SYR,WN,"Syracuse, NY",96,22,926.0
+SYR,YV,"Syracuse, NY",2,0,22.0
+SYR,YX,"Syracuse, NY",147,27,2546.0
+SYR,ZW,"Syracuse, NY",53,9,703.0
+TBN,OO,"Fort Leonard Wood, MO",51,8,463.0
+TLH,DL,"Tallahassee, FL",153,21,2256.0
+TLH,MQ,"Tallahassee, FL",125,11,1442.0
+TLH,OH,"Tallahassee, FL",133,25,2185.0
+TLH,OO,"Tallahassee, FL",30,12,438.0
+TOL,G4,"Toledo, OH",28,12,304.0
+TOL,MQ,"Toledo, OH",31,5,236.0
+TOL,PT,"Toledo, OH",29,5,514.0
+TPA,AA,"Tampa, FL",978,248,14705.0
+TPA,AS,"Tampa, FL",45,4,803.0
+TPA,B6,"Tampa, FL",344,99,5460.0
+TPA,DL,"Tampa, FL",1005,177,14227.0
+TPA,F9,"Tampa, FL",364,75,6716.0
+TPA,MQ,"Tampa, FL",118,19,1634.0
+TPA,NK,"Tampa, FL",371,53,5203.0
+TPA,UA,"Tampa, FL",474,90,7805.0
+TPA,WN,"Tampa, FL",1886,645,22659.0
+TRI,9E,"Bristol/Johnson City/Kingsport, TN",149,28,2872.0
+TRI,G4,"Bristol/Johnson City/Kingsport, TN",19,8,206.0
+TRI,OH,"Bristol/Johnson City/Kingsport, TN",60,9,1330.0
+TRI,OO,"Bristol/Johnson City/Kingsport, TN",62,11,836.0
+TRI,PT,"Bristol/Johnson City/Kingsport, TN",52,9,826.0
+TTN,F9,"Trenton, NJ",175,38,3122.0
+TUL,AA,"Tulsa, OK",201,30,3325.0
+TUL,C5,"Tulsa, OK",87,10,1251.0
+TUL,DL,"Tulsa, OK",114,12,1469.0
+TUL,G4,"Tulsa, OK",59,16,804.0
+TUL,MQ,"Tulsa, OK",85,9,1286.0
+TUL,OH,"Tulsa, OK",52,3,804.0
+TUL,OO,"Tulsa, OK",296,43,4646.0
+TUL,UA,"Tulsa, OK",62,6,1029.0
+TUL,WN,"Tulsa, OK",466,80,4780.0
+TUL,YV,"Tulsa, OK",29,3,444.0
+TUL,YX,"Tulsa, OK",10,2,145.0
+TUS,AA,"Tucson, AZ",236,43,3152.0
+TUS,AS,"Tucson, AZ",31,7,479.0
+TUS,DL,"Tucson, AZ",86,5,1223.0
+TUS,OO,"Tucson, AZ",628,67,9380.0
+TUS,WN,"Tucson, AZ",263,46,2889.0
+TUS,YV,"Tucson, AZ",35,7,506.0
+TVC,9E,"Traverse City, MI",100,14,1424.0
+TVC,DL,"Traverse City, MI",44,3,519.0
+TVC,G4,"Traverse City, MI",19,10,228.0
+TVC,MQ,"Traverse City, MI",160,54,2111.0
+TVC,OH,"Traverse City, MI",5,3,80.0
+TVC,OO,"Traverse City, MI",155,19,2197.0
+TVC,UA,"Traverse City, MI",65,9,796.0
+TVC,YV,"Traverse City, MI",5,2,65.0
+TVC,YX,"Traverse City, MI",93,16,1263.0
+TVC,ZW,"Traverse City, MI",62,8,870.0
+TWF,OO,"Twin Falls, ID",31,1,281.0
+TXK,C5,"Texarkana, AR",22,5,307.0
+TXK,MQ,"Texarkana, AR",84,8,890.0
+TYR,MQ,"Tyler, TX",84,15,952.0
+TYS,9E,"Knoxville, TN",210,31,3388.0
+TYS,C5,"Knoxville, TN",154,19,2564.0
+TYS,DL,"Knoxville, TN",140,20,2040.0
+TYS,F9,"Knoxville, TN",19,4,212.0
+TYS,G4,"Knoxville, TN",248,64,3105.0
+TYS,G7,"Knoxville, TN",31,4,704.0
+TYS,MQ,"Knoxville, TN",160,21,2171.0
+TYS,OH,"Knoxville, TN",236,49,4595.0
+TYS,OO,"Knoxville, TN",99,12,1540.0
+TYS,PT,"Knoxville, TN",92,12,1617.0
+TYS,YV,"Knoxville, TN",48,8,650.0
+TYS,ZW,"Knoxville, TN",8,0,119.0
+USA,G4,"Concord, NC",53,20,708.0
+VCT,OO,"Victoria, TX",53,1,496.0
+VEL,OO,"Vernal, UT",38,9,811.0
+VLD,9E,"Valdosta, GA",87,14,1413.0
+VPS,AA,"Valparaiso, FL",190,40,3230.0
+VPS,DL,"Valparaiso, FL",181,36,2588.0
+VPS,G4,"Valparaiso, FL",419,111,6017.0
+VPS,MQ,"Valparaiso, FL",15,3,214.0
+VPS,OH,"Valparaiso, FL",38,9,655.0
+VPS,WN,"Valparaiso, FL",138,22,1482.0
+VPS,YV,"Valparaiso, FL",16,8,189.0
+WRG,AS,"Wrangell, AK",61,9,556.0
+WYS,OO,"West Yellowstone, MT",63,7,746.0
+XNA,9E,"Fayetteville, AR",108,20,1632.0
+XNA,AA,"Fayetteville, AR",30,5,447.0
+XNA,C5,"Fayetteville, AR",123,18,2244.0
+XNA,DL,"Fayetteville, AR",31,3,423.0
+XNA,F9,"Fayetteville, AR",27,8,431.0
+XNA,G4,"Fayetteville, AR",105,33,1492.0
+XNA,MQ,"Fayetteville, AR",425,71,6392.0
+XNA,OO,"Fayetteville, AR",132,21,2428.0
+XNA,YX,"Fayetteville, AR",53,6,874.0
+XNA,ZW,"Fayetteville, AR",30,4,519.0
+XWA,OO,"Williston, ND",142,21,2604.0
+YAK,AS,"Yakutat, AK",60,6,669.0
+YKM,QX,"Yakima, WA",61,2,346.0
+YUM,OO,"Yuma, AZ",121,8,1855.0
