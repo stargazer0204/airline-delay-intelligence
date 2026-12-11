@@ -28,6 +28,21 @@ On-time performance is a core metric for any airline — IndiGo built its brand 
 
 *Full analysis: [`notebooks/02_eda.ipynb`](notebooks/02_eda.ipynb)*
 
+## Model results — predicting 15+ min late arrivals
+
+Time-based split: train Jul 1–17 · validation Jul 18–24 · **test Jul 25–31 (scored once)**. Only information available at prediction time is used.
+
+| Model | When it predicts | Test ROC-AUC |
+|---|---|---|
+| Planning model | at schedule time | **0.733** |
+| Day-of-operations model | when the aircraft's inbound leg lands | **0.826** |
+
+**Operating point:** the day-of-ops model flags **12.4%** of departures with **89% precision** — sized for an ops control centre that can act on ~10–15% of flights (spare crew/aircraft, gate and passenger-connection alerts).
+
+Adding the inbound-delay feature (from the propagation analysis) improved ROC-AUC by **+0.12** — more than switching from logistic regression to gradient boosting (~+0.02).
+
+*Full modelling notebook: [`notebooks/03_model.ipynb`](notebooks/03_model.ipynb)*
+
 ## Data
 - **Origin:** U.S. Bureau of Transportation Statistics (BTS) — *Reporting Carrier On-Time Performance* data
 - **Mirror used:** Kaggle — [Flight Status Prediction (robikscube)](https://www.kaggle.com/datasets/robikscube/flight-delay-dataset-20182022). The BTS site (transtats.bts.gov) was unreachable from India, so this BTS-derived mirror is used.
@@ -66,7 +81,7 @@ Then download the data (see **Data** above) and run `notebooks/01_data_cleaning.
 - [x] Phase 1a — Repo scaffold
 - [x] Phase 1b — Data download, data dictionary, cleaning notebook
 - [x] Phase 2 — Exploratory analysis (timing, airports, airlines, routes, delay propagation)
-- [ ] Phase 3 — Delay prediction model
+- [x] Phase 3 — Delay prediction model (planning AUC 0.733 · day-of-ops AUC 0.826)
 - [ ] Phase 4 — Insights write-up & ops dashboard
 
 ## Tech
