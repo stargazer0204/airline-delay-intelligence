@@ -9,3 +9,7 @@ seaborn>=0.13
 
 # Notebooks (lets VS Code run .ipynb files with this venv)
 ipykernel>=6.29
+
+
+# Modelling
+scikit-learn>=1.5
