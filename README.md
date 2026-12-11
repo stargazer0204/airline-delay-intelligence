@@ -1,5 +1,7 @@
 # ✈️ Airline Operational Intelligence & Flight Delay Prediction
 
+**🔗 Live dashboard: [airline-delay-intelligence.streamlit.app](https://airline-delay-intelligence.streamlit.app/)** — filter by airline; explore delays by hour, airport and delay propagation.
+
 Predicting flight delays and surfacing the operational drivers behind them (carrier, airport, route, time of day, aircraft rotation) using U.S. Bureau of Transportation Statistics (BTS) on-time performance data.
 
 ## Why this project
@@ -27,6 +29,8 @@ On-time performance is a core metric for any airline — IndiGo built its brand 
 **4. Routes into leisure hubs (Orlando, Las Vegas) are the most delay-prone;** all five best routes end in Seattle.
 
 *Full analysis: [`notebooks/02_eda.ipynb`](notebooks/02_eda.ipynb)*
+
+📄 **Recommendations for airline ops:** [`reports/insights.md`](reports/insights.md)
 
 ## Model results — predicting 15+ min late arrivals
 
@@ -82,7 +86,7 @@ Then download the data (see **Data** above) and run `notebooks/01_data_cleaning.
 - [x] Phase 1b — Data download, data dictionary, cleaning notebook
 - [x] Phase 2 — Exploratory analysis (timing, airports, airlines, routes, delay propagation)
 - [x] Phase 3 — Delay prediction model (planning AUC 0.733 · day-of-ops AUC 0.826)
-- [ ] Phase 4 — Insights write-up & ops dashboard
+- [x] Phase 4 — Insights write-up & live dashboard
 
 ## Tech
 Python · pandas · Jupyter · scikit-learn · matplotlib/seaborn
